@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% block title %}Login — RetailAI{% endblock %}
+{% block content %}
+<div class="auth-page">
+  <div class="auth-visual">
+    <div class="auth-visual-content">
+      <i class="fa-solid fa-shield-halved auth-big-icon"></i>
+      <h2>Welcome Back</h2>
+      <p>Log in to access your personal dashboard, view predictions and manage your retail data.</p>
+      <ul class="auth-perks">
+        <li><i class="fa-solid fa-check"></i> Secure login</li>
+        <li><i class="fa-solid fa-check"></i> Personal dashboard</li>
+        <li><i class="fa-solid fa-check"></i> Prediction history</li>
+        <li><i class="fa-solid fa-check"></i> Data management</li>
+      </ul>
+    </div>
+  </div>
+  <div class="auth-form-wrap">
+    <div class="auth-card glass-card">
+      <div class="auth-card-header">
+        <h1>Login</h1>
+        <p>New here? <a href="{{ url_for('signup') }}">Create an account</a></p>
+      </div>
+      <form id="loginForm">
+        <div class="form-group">
+          <label><i class="fa-solid fa-user"></i> Username or Email</label>
+          <input type="text" name="identifier" placeholder="Enter username or email" required class="form-control">
+        </div>
+        <div class="form-group">
+          <label><i class="fa-solid fa-lock"></i> Password</label>
+          <div class="input-with-icon">
+            <input type="password" name="password" id="password" placeholder="Enter your password" required class="form-control">
+            <i class="fa-solid fa-eye toggle-pw" onclick="togglePw('password',this)"></i>
+          </div>
+        </div>
+        <div class="form-group flex-between">
+          <label class="checkbox-label">
+            <input type="checkbox"> Remember me
+          </label>
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn-submit" id="loginBtn">
+          <span class="btn-text"><i class="fa-solid fa-right-to-bracket"></i> Login</span>
+          <span class="btn-loader" style="display:none"><i class="fa-solid fa-spinner fa-spin"></i></span>
+        </button>
+      </form>
+      <div class="auth-demo-hint">
+        <p><i class="fa-solid fa-info-circle"></i> Demo: signup first, then login with your credentials.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block extra_js %}
+<script>
+document.getElementById('loginForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('loginBtn');
+  btn.querySelector('.btn-text').style.display='none';
+  btn.querySelector('.btn-loader').style.display='inline';
+  btn.disabled=true;
+  const fd = new FormData(this);
+  try {
+    const res = await fetch('/login',{method:'POST',body:fd});
+    const data = await res.json();
+    showToast(data.message, data.status);
+    if(data.status==='success'){
+      setTimeout(()=>window.location.href='/dashboard',1200);
+    }
+  } catch(err){ showToast('Network error. Try again.','error'); }
+  btn.querySelector('.btn-text').style.display='inline';
+  btn.querySelector('.btn-loader').style.display='none';
+  btn.disabled=false;
+});
+</script>
+{% endblock %}

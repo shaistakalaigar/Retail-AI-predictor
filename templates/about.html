@@ -1,0 +1,131 @@
+{% extends 'base.html' %}
+{% block title %}About — RetailAI{% endblock %}
+{% block content %}
+
+<section class="page-hero">
+  <div class="page-hero-content">
+    <div class="section-tag">Final Year Project</div>
+    <h1>About <span class="gradient-text">RetailAI</span></h1>
+    <p>AI Based Supply and Demand Prediction System for Local Retail Markets</p>
+  </div>
+</section>
+
+<section class="about-section">
+  <div class="about-grid">
+    <div class="about-text glass-card">
+      <h2><i class="fa-solid fa-bullseye"></i> Project Objective</h2>
+      <p>RetailAI is a final year B.Tech/MCA/BCA project that aims to develop an intelligent, AI-powered web application capable of predicting supply and demand trends for local retail businesses using historical sales data.</p>
+      <p>The system empowers small and medium retail shop owners to make data-driven decisions about inventory management, procurement, and stocking strategies — reducing wastage and increasing profitability.</p>
+    </div>
+    <div class="about-text glass-card">
+      <h2><i class="fa-solid fa-lightbulb"></i> Problem Statement</h2>
+      <p>Local retail markets often face overstock or understock problems due to a lack of proper demand forecasting. Traditional methods rely on intuition and experience, which can lead to financial losses.</p>
+      <p>RetailAI solves this by allowing business owners to upload their historical sales CSVs and receive machine learning-powered demand predictions with visual analytics.</p>
+    </div>
+  </div>
+</section>
+
+<section class="modules-section">
+  <div class="section-header">
+    <div class="section-tag">System Modules</div>
+    <h2>Key <span class="gradient-text">Modules</span></h2>
+  </div>
+  <div class="modules-grid">
+    <div class="module-card glass-card">
+      <div class="mod-num">01</div>
+      <i class="fa-solid fa-user-shield module-icon"></i>
+      <h3>User Authentication</h3>
+      <p>Secure registration and login with bcrypt password hashing. Users have private dashboards and individual prediction histories.</p>
+    </div>
+    <div class="module-card glass-card">
+      <div class="mod-num">02</div>
+      <i class="fa-solid fa-file-import module-icon"></i>
+      <h3>Data Input Module</h3>
+      <p>CSV file upload with automatic parsing, null handling, data type inference, and column detection for products and targets.</p>
+    </div>
+    <div class="module-card glass-card">
+      <div class="mod-num">03</div>
+      <i class="fa-solid fa-brain module-icon"></i>
+      <h3>ML Prediction Engine</h3>
+      <p>Supports Linear Regression and Random Forest algorithms. Automatically trains models on uploaded data and generates future demand predictions.</p>
+    </div>
+    <div class="module-card glass-card">
+      <div class="mod-num">04</div>
+      <i class="fa-solid fa-chart-pie module-icon"></i>
+      <h3>Visualization Module</h3>
+      <p>Interactive Chart.js charts: Actual vs Predicted line charts, bar comparisons, scatter plots for accuracy, and moving average trend analysis.</p>
+    </div>
+    <div class="module-card glass-card">
+      <div class="mod-num">05</div>
+      <i class="fa-solid fa-warehouse module-icon"></i>
+      <h3>Inventory Advisor</h3>
+      <p>Calculates safety stock and reorder points. Provides smart recommendations to increase, decrease or maintain stock based on predicted demand.</p>
+    </div>
+    <div class="module-card glass-card">
+      <div class="mod-num">06</div>
+      <i class="fa-solid fa-database module-icon"></i>
+      <h3>Data Management</h3>
+      <p>SQLite database stores users, prediction logs, file metadata, and contact messages. All data persists across sessions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tech-section">
+  <div class="section-header">
+    <div class="section-tag">Technology Stack</div>
+    <h2>Built With <span class="gradient-text">Modern Tech</span></h2>
+  </div>
+  <div class="tech-grid">
+    <div class="tech-card"><i class="fa-brands fa-python" style="color:#3572A5"></i><span>Python 3</span></div>
+    <div class="tech-card"><i class="fa-solid fa-flask" style="color:#f5576c"></i><span>Flask</span></div>
+    <div class="tech-card"><i class="fa-brands fa-html5" style="color:#E44D26"></i><span>HTML5</span></div>
+    <div class="tech-card"><i class="fa-brands fa-css3-alt" style="color:#2965F1"></i><span>CSS3</span></div>
+    <div class="tech-card"><i class="fa-brands fa-js" style="color:#F7DF1E"></i><span>JavaScript</span></div>
+    <div class="tech-card"><i class="fa-solid fa-chart-bar" style="color:#667eea"></i><span>Chart.js</span></div>
+    <div class="tech-card"><i class="fa-solid fa-robot" style="color:#43e97b"></i><span>Scikit-learn</span></div>
+    <div class="tech-card"><i class="fa-solid fa-database" style="color:#4facfe"></i><span>SQLite</span></div>
+    <div class="tech-card"><i class="fa-solid fa-table" style="color:#fa709a"></i><span>Pandas</span></div>
+    <div class="tech-card"><i class="fa-solid fa-square-root-variable" style="color:#fee140"></i><span>NumPy</span></div>
+  </div>
+</section>
+
+<section class="ai-explain-section">
+  <div class="ai-explain-inner glass-card">
+    <div class="ai-explain-text">
+      <div class="section-tag">How AI Works</div>
+      <h2>Machine Learning <span class="gradient-text">Explained</span></h2>
+      <p>Our system uses two primary ML models:</p>
+      <div class="model-explain">
+        <h4><i class="fa-solid fa-line-chart"></i> Linear Regression</h4>
+        <p>Models the linear relationship between features (month, price, stock) and the target (demand/sales). Fast, interpretable, and effective for trend-based data.</p>
+      </div>
+      <div class="model-explain">
+        <h4><i class="fa-solid fa-tree"></i> Random Forest</h4>
+        <p>An ensemble of decision trees that captures non-linear patterns in sales data. More robust to noisy or complex datasets with high accuracy.</p>
+      </div>
+    </div>
+    <div class="ai-explain-chart">
+      <canvas id="aboutChart" height="280"></canvas>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const labels = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const actual = [200,230,210,280,310,290,340,370,350,400,420,460];
+const lr = [210,225,215,275,305,295,335,365,355,395,425,455];
+const rf = [205,232,208,282,308,292,342,368,352,402,422,462];
+new Chart(document.getElementById('aboutChart'),{
+  type:'line',
+  data:{labels,datasets:[
+    {label:'Actual Sales',data:actual,borderColor:'#4facfe',backgroundColor:'rgba(79,172,254,0.1)',tension:0.4,fill:true},
+    {label:'Linear Regression',data:lr,borderColor:'#43e97b',borderDash:[6,3],tension:0.4,fill:false},
+    {label:'Random Forest',data:rf,borderColor:'#fa709a',borderDash:[3,3],tension:0.4,fill:false}
+  ]},
+  options:{responsive:true,plugins:{legend:{labels:{color:'#ccc'}}},scales:{x:{ticks:{color:'#888'}},y:{ticks:{color:'#888'}}}}
+});
+</script>
+{% endblock %}

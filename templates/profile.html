@@ -1,0 +1,110 @@
+{% extends 'base.html' %}
+{% block title %}Profile — RetailAI{% endblock %}
+{% block content %}
+<div class="profile-page">
+  <div class="profile-hero">
+    <div class="profile-avatar-wrap">
+      <div class="profile-avatar-lg"><i class="fa-solid fa-circle-user"></i></div>
+      <div class="profile-badge-online"></div>
+    </div>
+    <div class="profile-info">
+      <h1>{{ user.username }}</h1>
+      <p>{{ user.email }}</p>
+      <span class="profile-since">Member since {{ user.created_at[:10] }}</span>
+    </div>
+  </div>
+
+  <div class="profile-grid">
+    <!-- Stats -->
+    <div class="profile-stats glass-card">
+      <h3><i class="fa-solid fa-chart-simple"></i> Your Statistics</h3>
+      <div class="stat-rows">
+        <div class="stat-row"><span>Total Predictions</span><strong>{{ predictions|length }}</strong></div>
+        <div class="stat-row"><span>Files Uploaded</span><strong>{{ files|length }}</strong></div>
+        <div class="stat-row"><span>Best R² Score</span><strong>{% if predictions %}{{ "%.4f"|format(predictions|map(attribute='r2')|max) }}{% else %}—{% endif %}</strong></div>
+        <div class="stat-row"><span>Last Active</span><strong>{% if predictions %}{{ predictions[0].created_at[:10] }}{% else %}Today{% endif %}</strong></div>
+      </div>
+    </div>
+
+    <!-- Activity Chart -->
+    <div class="profile-activity glass-card">
+      <h3><i class="fa-solid fa-chart-line"></i> Prediction Activity</h3>
+      <canvas id="activityChart" height="180"></canvas>
+    </div>
+
+    <!-- Recent Predictions -->
+    <div class="profile-history glass-card" style="grid-column:1/-1">
+      <h3><i class="fa-solid fa-clock-rotate-left"></i> Recent Predictions</h3>
+      {% if predictions %}
+      <table class="data-table">
+        <thead><tr><th>Product</th><th>Predicted Demand</th><th>Model</th><th>R² Score</th><th>MAE</th><th>Date</th></tr></thead>
+        <tbody>
+          {% for p in predictions %}
+          <tr>
+            <td><span class="badge-product">{{ p.product_name }}</span></td>
+            <td><strong>{{ "%.2f"|format(p.predicted_demand) }}</strong></td>
+            <td><span class="badge-model">{{ p.model_used }}</span></td>
+            <td><span class="badge-score">{{ "%.4f"|format(p.r2) }}</span></td>
+            <td>{{ "%.4f"|format(p.mae) }}</td>
+            <td>{{ p.created_at[:16] }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <div class="empty-state"><i class="fa-solid fa-chart-simple"></i><p>No predictions yet. Head to the <a href="{{ url_for('dashboard') }}" style="color:var(--accent)">dashboard</a> to get started!</p></div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<style>
+.profile-page { padding: calc(var(--nav-h) + 3rem) 4rem 4rem; max-width: 1100px; margin: 0 auto; }
+.profile-hero { display:flex; align-items:center; gap:2rem; margin-bottom:2.5rem; }
+.profile-avatar-wrap { position:relative; }
+.profile-avatar-lg { font-size:5rem; color:var(--accent); }
+.profile-badge-online { position:absolute; bottom:8px; right:4px; width:16px; height:16px; background:var(--green); border-radius:50%; border:3px solid var(--bg); }
+.profile-info h1 { font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; }
+.profile-info p { color:var(--text2); margin:4px 0; }
+.profile-since { display:inline-block; background:rgba(102,126,234,0.1); border:1px solid rgba(102,126,234,0.2); color:var(--accent); padding:4px 14px; border-radius:20px; font-size:0.8rem; margin-top:6px; }
+.profile-grid { display:grid; grid-template-columns:1fr 1.5fr; gap:1.5rem; }
+.profile-stats h3, .profile-activity h3, .profile-history h3 { font-family:'Syne',sans-serif; font-size:1rem; font-weight:700; margin-bottom:1.2rem; display:flex; align-items:center; gap:8px; }
+.stat-rows { display:flex; flex-direction:column; gap:12px; }
+.stat-row { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border); font-size:0.9rem; }
+.stat-row span { color:var(--text2); }
+.stat-row strong { font-family:'Syne',sans-serif; font-size:1.1rem; }
+@media(max-width:768px){ .profile-page{padding:calc(var(--nav-h)+1.5rem) 1.5rem 2rem;} .profile-grid{grid-template-columns:1fr;} }
+</style>
+{% endblock %}
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const preds = {{ predictions_json | safe }};
+// Build per-day activity from prediction dates
+const counts = {};
+preds.forEach(p => {
+  const d = p.created_at.slice(0,10);
+  counts[d] = (counts[d]||0)+1;
+});
+const labels = Object.keys(counts).slice(-10);
+const values = labels.map(l => counts[l]);
+if(labels.length === 0){ labels.push('No data'); values.push(0); }
+
+new Chart(document.getElementById('activityChart'), {
+  type: 'bar',
+  data: {
+    labels, datasets:[{
+      label:'Predictions',
+      data: values,
+      backgroundColor:'rgba(102,126,234,0.6)',
+      borderRadius: 8
+    }]
+  },
+  options:{
+    responsive:true,
+    plugins:{legend:{display:false}},
+    scales:{x:{ticks:{color:'#888'}},y:{ticks:{color:'#888',stepSize:1}}}
+  }
+});
+</script>
+{% endblock %}

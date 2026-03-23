@@ -1,0 +1,98 @@
+{% extends 'base.html' %}
+{% block title %}Sign Up — RetailAI{% endblock %}
+{% block content %}
+<div class="auth-page">
+  <div class="auth-visual">
+    <div class="auth-visual-content">
+      <i class="fa-solid fa-chart-line auth-big-icon"></i>
+      <h2>Join RetailAI</h2>
+      <p>Start predicting demand and optimizing your retail inventory with the power of AI.</p>
+      <ul class="auth-perks">
+        <li><i class="fa-solid fa-check"></i> Free to use</li>
+        <li><i class="fa-solid fa-check"></i> Upload unlimited CSV datasets</li>
+        <li><i class="fa-solid fa-check"></i> AI-powered predictions</li>
+        <li><i class="fa-solid fa-check"></i> Interactive charts</li>
+      </ul>
+    </div>
+  </div>
+  <div class="auth-form-wrap">
+    <div class="auth-card glass-card">
+      <div class="auth-card-header">
+        <h1>Create Account</h1>
+        <p>Already have an account? <a href="{{ url_for('login') }}">Login here</a></p>
+      </div>
+      <form id="signupForm">
+        <div class="form-group">
+          <label><i class="fa-solid fa-user"></i> Username</label>
+          <input type="text" name="username" id="username" placeholder="Enter your username" required class="form-control">
+        </div>
+        <div class="form-group">
+          <label><i class="fa-solid fa-envelope"></i> Email Address</label>
+          <input type="email" name="email" id="email" placeholder="Enter your email" required class="form-control">
+        </div>
+        <div class="form-group">
+          <label><i class="fa-solid fa-lock"></i> Password</label>
+          <div class="input-with-icon">
+            <input type="password" name="password" id="password" placeholder="Min 6 characters" required class="form-control">
+            <i class="fa-solid fa-eye toggle-pw" onclick="togglePw('password',this)"></i>
+          </div>
+          <div class="password-strength" id="pwStrength"></div>
+        </div>
+        <div class="form-group">
+          <label><i class="fa-solid fa-lock"></i> Confirm Password</label>
+          <div class="input-with-icon">
+            <input type="password" name="confirm_password" id="confirm_password" placeholder="Re-enter password" required class="form-control">
+            <i class="fa-solid fa-eye toggle-pw" onclick="togglePw('confirm_password',this)"></i>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" required> I agree to the <a href="#">Terms & Conditions</a>
+          </label>
+        </div>
+        <button type="submit" class="btn-submit" id="signupBtn">
+          <span class="btn-text"><i class="fa-solid fa-user-plus"></i> Create Account</span>
+          <span class="btn-loader" style="display:none"><i class="fa-solid fa-spinner fa-spin"></i></span>
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block extra_js %}
+<script>
+document.getElementById('password').addEventListener('input', function() {
+  const v = this.value;
+  const el = document.getElementById('pwStrength');
+  if(!v){el.innerHTML='';return;}
+  let strength = 0;
+  if(v.length>=6) strength++;
+  if(/[A-Z]/.test(v)) strength++;
+  if(/[0-9]/.test(v)) strength++;
+  if(/[^a-zA-Z0-9]/.test(v)) strength++;
+  const labels = ['','Weak','Fair','Good','Strong'];
+  const colors = ['','#f5576c','#fa709a','#4facfe','#43e97b'];
+  el.innerHTML = `<div class="strength-bar"><div style="width:${strength*25}%;background:${colors[strength]};height:4px;border-radius:4px;transition:all .3s"></div></div><small style="color:${colors[strength]}">${labels[strength]}</small>`;
+});
+
+document.getElementById('signupForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('signupBtn');
+  btn.querySelector('.btn-text').style.display='none';
+  btn.querySelector('.btn-loader').style.display='inline';
+  btn.disabled=true;
+  const fd = new FormData(this);
+  try {
+    const res = await fetch('/signup', {method:'POST', body:fd});
+    const data = await res.json();
+    showToast(data.message, data.status);
+    if(data.status==='success'){
+      setTimeout(()=>window.location.href='/login',1500);
+    }
+  } catch(err){ showToast('Network error. Try again.','error'); }
+  btn.querySelector('.btn-text').style.display='inline';
+  btn.querySelector('.btn-loader').style.display='none';
+  btn.disabled=false;
+});
+</script>
+{% endblock %}

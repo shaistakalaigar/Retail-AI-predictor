@@ -1,0 +1,1501 @@
+date,store_id,product,category,price,promotion,holiday,weather,inventory_level,sales
+2024-01-01,102,Tomato,Vegetables,161.34,0,0,Sunny,114,94
+2024-01-02,102,Onion,Vegetables,73.4,0,0,Sunny,146,107
+2024-01-03,105,Eggs,Poultry,10.15,1,0,Rainy,164,128
+2024-01-04,103,Cooking Oil,Grocery,85.97,0,1,Cloudy,154,142
+2024-01-05,104,Bread,Bakery,125.43,0,0,Sunny,51,33
+2024-01-06,104,Sugar,Grocery,28.56,0,0,Cloudy,71,27
+2024-01-07,102,Biscuits,Snacks,84.3,0,0,Rainy,71,33
+2024-01-08,104,Noodles,Snacks,170.03,0,0,Rainy,99,69
+2024-01-09,101,Coffee,Beverages,61.56,1,0,Sunny,220,196
+2024-01-10,103,Coffee,Beverages,24.16,1,0,Cloudy,137,120
+2024-01-11,101,Milk,Dairy,160.13,0,1,Rainy,78,62
+2024-01-12,105,Potato,Vegetables,128.43,0,0,Cloudy,167,118
+2024-01-13,103,Eggs,Poultry,178.57,0,0,Rainy,34,20
+2024-01-14,102,Sugar,Grocery,54.84,0,0,Cloudy,83,61
+2024-01-15,105,Milk,Dairy,15.97,0,0,Rainy,218,170
+2024-01-16,103,Coffee,Beverages,112.57,0,1,Cloudy,157,120
+2024-01-17,103,Wheat Flour,Grains,128.63,0,0,Rainy,184,147
+2024-01-18,101,Potato,Vegetables,70.42,0,0,Rainy,157,135
+2024-01-19,105,Potato,Vegetables,67.91,0,0,Rainy,103,70
+2024-01-20,101,Noodles,Snacks,41.98,0,0,Sunny,92,71
+2024-01-21,103,Biscuits,Snacks,142.3,1,0,Sunny,163,152
+2024-01-22,103,Wheat Flour,Grains,88.1,0,0,Sunny,156,145
+2024-01-23,103,Bread,Bakery,103.0,1,0,Cloudy,188,162
+2024-01-24,103,Noodles,Snacks,162.6,0,1,Rainy,230,188
+2024-01-25,104,Potato,Vegetables,70.95,0,0,Cloudy,201,166
+2024-01-26,101,Milk,Dairy,163.81,0,0,Sunny,235,187
+2024-01-27,102,Wheat Flour,Grains,169.16,0,0,Rainy,134,118
+2024-01-28,102,Tea Powder,Beverages,43.24,1,0,Sunny,189,168
+2024-01-29,103,Bread,Bakery,181.08,0,0,Cloudy,92,67
+2024-01-30,101,Milk,Dairy,172.7,0,0,Cloudy,230,183
+2024-01-31,101,Onion,Vegetables,125.22,0,0,Cloudy,139,112
+2024-02-01,104,Biscuits,Snacks,114.26,0,0,Sunny,193,180
+2024-02-02,103,Rice,Grains,103.84,0,0,Cloudy,206,164
+2024-02-03,105,Tea Powder,Beverages,106.67,0,0,Rainy,87,70
+2024-02-04,101,Cooking Oil,Grocery,92.53,0,0,Cloudy,108,80
+2024-02-05,105,Curd,Dairy,14.62,0,0,Rainy,80,65
+2024-02-06,105,Milk,Dairy,152.07,1,0,Rainy,178,134
+2024-02-07,101,Tea Powder,Beverages,172.07,0,0,Cloudy,113,86
+2024-02-08,102,Potato,Vegetables,84.99,1,1,Rainy,117,86
+2024-02-09,101,Tomato,Vegetables,36.62,0,0,Sunny,204,156
+2024-02-10,104,Coffee,Beverages,66.34,0,0,Sunny,199,154
+2024-02-11,104,Coffee,Beverages,46.91,0,0,Rainy,166,134
+2024-02-12,103,Noodles,Snacks,81.36,0,0,Rainy,213,182
+2024-02-13,103,Sugar,Grocery,173.48,0,0,Cloudy,162,120
+2024-02-14,105,Onion,Vegetables,156.3,0,0,Rainy,174,135
+2024-02-15,104,Noodles,Snacks,142.91,0,0,Rainy,174,135
+2024-02-16,102,Milk,Dairy,161.09,0,0,Cloudy,168,136
+2024-02-17,102,Noodles,Snacks,142.24,0,0,Sunny,149,115
+2024-02-18,105,Onion,Vegetables,187.58,0,0,Cloudy,79,41
+2024-02-19,101,Tomato,Vegetables,19.07,0,0,Rainy,71,48
+2024-02-20,104,Tea Powder,Beverages,18.74,0,0,Sunny,198,163
+2024-02-21,105,Sugar,Grocery,103.41,0,0,Rainy,61,42
+2024-02-22,103,Eggs,Poultry,130.67,0,0,Rainy,125,115
+2024-02-23,102,Onion,Vegetables,135.15,0,0,Cloudy,188,147
+2024-02-24,101,Cooking Oil,Grocery,162.18,0,0,Sunny,244,198
+2024-02-25,105,Tea Powder,Beverages,83.36,1,1,Sunny,106,66
+2024-02-26,102,Biscuits,Snacks,13.46,0,0,Sunny,65,27
+2024-02-27,104,Sugar,Grocery,139.51,0,0,Cloudy,97,77
+2024-02-28,105,Coffee,Beverages,17.45,0,1,Rainy,230,186
+2024-02-29,105,Rice,Grains,149.01,0,0,Cloudy,53,31
+2024-03-01,104,Tomato,Vegetables,153.36,0,1,Rainy,180,146
+2024-03-02,101,Eggs,Poultry,66.55,0,0,Sunny,187,166
+2024-03-03,102,Potato,Vegetables,70.67,1,1,Cloudy,190,165
+2024-03-04,104,Bread,Bakery,27.42,0,0,Sunny,104,72
+2024-03-05,102,Potato,Vegetables,31.56,1,1,Rainy,231,187
+2024-03-06,102,Tomato,Vegetables,113.72,1,1,Sunny,246,199
+2024-03-07,102,Tomato,Vegetables,90.96,0,0,Cloudy,62,24
+2024-03-08,104,Bread,Bakery,54.31,0,0,Rainy,180,164
+2024-03-09,105,Potato,Vegetables,122.46,0,0,Cloudy,175,127
+2024-03-10,105,Cooking Oil,Grocery,57.26,0,0,Sunny,174,145
+2024-03-11,105,Tea Powder,Beverages,155.77,1,0,Cloudy,165,131
+2024-03-12,105,Onion,Vegetables,110.39,0,0,Sunny,110,80
+2024-03-13,104,Eggs,Poultry,185.68,1,0,Cloudy,208,185
+2024-03-14,101,Noodles,Snacks,96.36,0,0,Cloudy,50,31
+2024-03-15,104,Onion,Vegetables,84.96,0,0,Rainy,218,183
+2024-03-16,104,Onion,Vegetables,77.14,0,0,Sunny,200,174
+2024-03-17,105,Potato,Vegetables,68.81,1,0,Sunny,129,85
+2024-03-18,102,Coffee,Beverages,188.7,0,0,Sunny,68,29
+2024-03-19,101,Wheat Flour,Grains,114.8,0,0,Rainy,206,165
+2024-03-20,103,Noodles,Snacks,38.58,0,0,Rainy,78,56
+2024-03-21,104,Rice,Grains,99.05,0,0,Cloudy,128,114
+2024-03-22,102,Eggs,Poultry,183.5,0,0,Rainy,128,102
+2024-03-23,104,Bread,Bakery,95.6,0,1,Sunny,196,147
+2024-03-24,103,Wheat Flour,Grains,78.05,0,0,Rainy,163,142
+2024-03-25,101,Rice,Grains,114.86,0,0,Sunny,163,131
+2024-03-26,104,Noodles,Snacks,159.09,0,0,Cloudy,100,57
+2024-03-27,101,Wheat Flour,Grains,84.53,0,1,Sunny,152,113
+2024-03-28,101,Tomato,Vegetables,109.48,0,0,Rainy,119,93
+2024-03-29,105,Tea Powder,Beverages,22.58,0,0,Rainy,165,145
+2024-03-30,104,Milk,Dairy,112.08,0,0,Cloudy,136,123
+2024-03-31,105,Onion,Vegetables,88.22,1,0,Rainy,189,161
+2024-04-01,101,Bread,Bakery,42.1,0,0,Sunny,173,152
+2024-04-02,101,Sugar,Grocery,179.9,0,0,Cloudy,76,45
+2024-04-03,102,Noodles,Snacks,107.21,0,0,Sunny,65,55
+2024-04-04,102,Onion,Vegetables,152.17,0,0,Cloudy,79,47
+2024-04-05,103,Biscuits,Snacks,97.88,1,0,Cloudy,182,150
+2024-04-06,103,Biscuits,Snacks,152.43,0,0,Rainy,168,144
+2024-04-07,102,Potato,Vegetables,150.11,0,0,Sunny,179,145
+2024-04-08,105,Rice,Grains,75.16,0,0,Sunny,210,165
+2024-04-09,102,Noodles,Snacks,150.0,0,0,Cloudy,234,188
+2024-04-10,105,Eggs,Poultry,180.93,0,0,Cloudy,182,140
+2024-04-11,103,Bread,Bakery,29.34,0,0,Rainy,120,81
+2024-04-12,105,Noodles,Snacks,20.57,1,0,Cloudy,108,75
+2024-04-13,101,Noodles,Snacks,180.36,0,1,Cloudy,175,128
+2024-04-14,103,Milk,Dairy,165.96,1,0,Rainy,226,212
+2024-04-15,104,Eggs,Poultry,193.92,1,0,Sunny,96,86
+2024-04-16,104,Sugar,Grocery,155.88,0,0,Cloudy,108,96
+2024-04-17,104,Rice,Grains,80.15,0,0,Rainy,171,149
+2024-04-18,101,Onion,Vegetables,163.88,0,0,Sunny,195,162
+2024-04-19,104,Eggs,Poultry,88.25,0,1,Rainy,235,212
+2024-04-20,101,Bread,Bakery,148.86,1,0,Cloudy,110,79
+2024-04-21,104,Tea Powder,Beverages,169.95,0,0,Rainy,93,49
+2024-04-22,104,Bread,Bakery,45.42,0,0,Rainy,142,108
+2024-04-23,105,Wheat Flour,Grains,165.15,0,0,Cloudy,227,185
+2024-04-24,102,Tomato,Vegetables,93.36,0,0,Cloudy,121,72
+2024-04-25,103,Onion,Vegetables,128.61,0,1,Cloudy,100,76
+2024-04-26,101,Noodles,Snacks,127.81,0,0,Sunny,162,116
+2024-04-27,105,Cooking Oil,Grocery,151.35,0,0,Rainy,161,142
+2024-04-28,104,Rice,Grains,29.55,0,0,Sunny,72,34
+2024-04-29,103,Onion,Vegetables,38.48,0,0,Rainy,159,114
+2024-04-30,102,Curd,Dairy,146.07,0,0,Rainy,170,123
+2024-05-01,105,Eggs,Poultry,86.16,0,1,Rainy,165,138
+2024-05-02,105,Potato,Vegetables,58.64,1,0,Sunny,148,111
+2024-05-03,103,Noodles,Snacks,125.28,0,0,Sunny,180,170
+2024-05-04,101,Biscuits,Snacks,54.82,0,0,Cloudy,69,20
+2024-05-05,105,Noodles,Snacks,85.81,0,0,Sunny,217,173
+2024-05-06,102,Noodles,Snacks,88.76,1,1,Cloudy,252,216
+2024-05-07,101,Rice,Grains,121.54,0,1,Rainy,229,214
+2024-05-08,102,Bread,Bakery,183.82,0,0,Rainy,205,175
+2024-05-09,104,Rice,Grains,43.83,1,0,Rainy,151,102
+2024-05-10,103,Rice,Grains,66.92,0,0,Cloudy,122,81
+2024-05-11,102,Biscuits,Snacks,46.23,0,0,Cloudy,43,20
+2024-05-12,103,Milk,Dairy,96.12,0,0,Rainy,95,82
+2024-05-13,102,Rice,Grains,73.53,0,0,Rainy,172,129
+2024-05-14,105,Tea Powder,Beverages,162.14,1,0,Cloudy,57,47
+2024-05-15,101,Potato,Vegetables,52.17,0,0,Sunny,128,86
+2024-05-16,103,Tea Powder,Beverages,55.25,0,0,Rainy,176,163
+2024-05-17,102,Curd,Dairy,136.94,0,0,Rainy,68,26
+2024-05-18,104,Tomato,Vegetables,171.14,0,0,Sunny,112,101
+2024-05-19,103,Rice,Grains,165.31,0,0,Rainy,159,138
+2024-05-20,105,Curd,Dairy,128.59,0,0,Rainy,235,191
+2024-05-21,103,Curd,Dairy,195.16,1,0,Rainy,208,167
+2024-05-22,105,Rice,Grains,102.11,0,0,Rainy,92,44
+2024-05-23,105,Potato,Vegetables,36.48,1,1,Rainy,206,163
+2024-05-24,104,Tomato,Vegetables,139.8,1,0,Rainy,127,80
+2024-05-25,105,Wheat Flour,Grains,115.29,0,0,Cloudy,156,125
+2024-05-26,104,Bread,Bakery,60.1,0,0,Rainy,88,72
+2024-05-27,102,Sugar,Grocery,183.74,0,0,Rainy,83,73
+2024-05-28,103,Milk,Dairy,27.16,1,0,Cloudy,251,203
+2024-05-29,105,Onion,Vegetables,117.62,0,0,Rainy,117,75
+2024-05-30,101,Sugar,Grocery,15.92,0,0,Cloudy,171,128
+2024-05-31,101,Potato,Vegetables,156.47,0,0,Sunny,129,80
+2024-06-01,102,Sugar,Grocery,97.34,0,0,Cloudy,59,31
+2024-06-02,101,Bread,Bakery,27.4,1,0,Rainy,115,94
+2024-06-03,105,Biscuits,Snacks,192.05,1,0,Sunny,182,157
+2024-06-04,102,Eggs,Poultry,196.31,1,0,Cloudy,183,148
+2024-06-05,105,Noodles,Snacks,18.39,0,1,Rainy,146,130
+2024-06-06,103,Biscuits,Snacks,32.9,1,0,Rainy,171,131
+2024-06-07,101,Biscuits,Snacks,20.43,0,0,Cloudy,73,33
+2024-06-08,103,Onion,Vegetables,53.7,0,0,Sunny,222,187
+2024-06-09,101,Tomato,Vegetables,86.85,0,0,Sunny,187,160
+2024-06-10,103,Rice,Grains,178.34,0,0,Cloudy,232,189
+2024-06-11,103,Biscuits,Snacks,10.05,0,0,Cloudy,96,58
+2024-06-12,101,Biscuits,Snacks,26.82,0,0,Cloudy,68,29
+2024-06-13,103,Potato,Vegetables,73.91,0,0,Sunny,215,192
+2024-06-14,101,Onion,Vegetables,64.58,0,0,Sunny,116,92
+2024-06-15,105,Rice,Grains,84.41,0,1,Sunny,220,205
+2024-06-16,102,Tomato,Vegetables,177.03,1,0,Sunny,208,192
+2024-06-17,105,Curd,Dairy,22.35,0,0,Rainy,148,129
+2024-06-18,105,Cooking Oil,Grocery,43.54,0,0,Cloudy,56,24
+2024-06-19,102,Rice,Grains,108.47,0,0,Cloudy,209,182
+2024-06-20,105,Biscuits,Snacks,199.3,1,0,Sunny,146,128
+2024-06-21,103,Curd,Dairy,120.22,0,0,Cloudy,66,48
+2024-06-22,105,Milk,Dairy,191.57,1,0,Sunny,221,178
+2024-06-23,102,Onion,Vegetables,58.0,0,0,Rainy,78,56
+2024-06-24,105,Tea Powder,Beverages,24.46,1,0,Rainy,166,154
+2024-06-25,103,Onion,Vegetables,135.8,0,0,Sunny,148,99
+2024-06-26,105,Tea Powder,Beverages,171.61,1,0,Cloudy,173,128
+2024-06-27,102,Noodles,Snacks,142.81,0,0,Sunny,82,50
+2024-06-28,102,Sugar,Grocery,34.49,0,0,Cloudy,130,119
+2024-06-29,103,Biscuits,Snacks,153.76,0,0,Sunny,158,132
+2024-06-30,103,Onion,Vegetables,59.36,0,0,Cloudy,193,177
+2024-07-01,105,Sugar,Grocery,92.13,1,0,Cloudy,74,61
+2024-07-02,104,Curd,Dairy,140.7,0,0,Sunny,195,169
+2024-07-03,102,Sugar,Grocery,99.98,0,0,Rainy,71,33
+2024-07-04,105,Tea Powder,Beverages,152.43,0,0,Cloudy,200,158
+2024-07-05,102,Eggs,Poultry,80.65,1,0,Cloudy,256,213
+2024-07-06,105,Coffee,Beverages,189.42,0,0,Cloudy,196,176
+2024-07-07,103,Curd,Dairy,169.59,1,0,Cloudy,157,120
+2024-07-08,103,Coffee,Beverages,189.29,0,0,Rainy,160,150
+2024-07-09,101,Sugar,Grocery,179.88,0,0,Sunny,64,43
+2024-07-10,101,Wheat Flour,Grains,174.23,0,1,Rainy,217,179
+2024-07-11,103,Bread,Bakery,39.2,0,0,Cloudy,145,112
+2024-07-12,101,Tea Powder,Beverages,193.83,0,0,Rainy,174,145
+2024-07-13,105,Curd,Dairy,116.1,0,0,Rainy,147,136
+2024-07-14,102,Onion,Vegetables,92.32,1,0,Sunny,130,103
+2024-07-15,101,Biscuits,Snacks,195.19,1,0,Sunny,158,141
+2024-07-16,104,Cooking Oil,Grocery,101.3,0,0,Sunny,209,167
+2024-07-17,101,Sugar,Grocery,157.4,1,0,Sunny,239,197
+2024-07-18,102,Coffee,Beverages,24.93,0,0,Cloudy,217,193
+2024-07-19,103,Wheat Flour,Grains,17.82,0,1,Sunny,172,157
+2024-07-20,104,Potato,Vegetables,187.88,0,0,Rainy,44,27
+2024-07-21,103,Wheat Flour,Grains,128.81,1,0,Cloudy,148,123
+2024-07-22,101,Curd,Dairy,123.52,1,0,Cloudy,168,145
+2024-07-23,105,Cooking Oil,Grocery,147.72,0,0,Sunny,169,141
+2024-07-24,103,Tomato,Vegetables,99.33,1,0,Sunny,110,83
+2024-07-25,103,Eggs,Poultry,146.65,0,1,Sunny,202,165
+2024-07-26,101,Sugar,Grocery,86.62,0,0,Cloudy,175,154
+2024-07-27,104,Rice,Grains,174.97,1,0,Sunny,176,147
+2024-07-28,105,Tea Powder,Beverages,17.62,1,0,Rainy,182,137
+2024-07-29,103,Wheat Flour,Grains,123.57,1,0,Cloudy,185,164
+2024-07-30,102,Milk,Dairy,128.36,0,0,Cloudy,72,27
+2024-07-31,105,Biscuits,Snacks,44.14,0,1,Cloudy,150,103
+2024-08-01,101,Coffee,Beverages,93.06,0,0,Rainy,114,103
+2024-08-02,103,Tomato,Vegetables,41.07,0,1,Rainy,49,39
+2024-08-03,103,Onion,Vegetables,123.76,0,0,Cloudy,41,29
+2024-08-04,101,Eggs,Poultry,42.25,0,0,Rainy,34,20
+2024-08-05,104,Curd,Dairy,121.7,1,0,Rainy,113,67
+2024-08-06,104,Noodles,Snacks,136.12,0,0,Cloudy,190,167
+2024-08-07,103,Wheat Flour,Grains,33.36,0,0,Sunny,92,78
+2024-08-08,102,Rice,Grains,106.37,0,0,Sunny,105,62
+2024-08-09,103,Potato,Vegetables,131.43,1,0,Cloudy,249,217
+2024-08-10,102,Tea Powder,Beverages,111.13,0,0,Rainy,160,143
+2024-08-11,105,Wheat Flour,Grains,45.79,1,0,Rainy,168,125
+2024-08-12,102,Rice,Grains,169.24,1,0,Rainy,219,184
+2024-08-13,104,Onion,Vegetables,174.28,1,0,Sunny,82,72
+2024-08-14,102,Milk,Dairy,188.77,1,0,Sunny,120,102
+2024-08-15,101,Rice,Grains,87.31,1,0,Sunny,150,107
+2024-08-16,102,Coffee,Beverages,155.39,1,0,Rainy,212,180
+2024-08-17,101,Milk,Dairy,175.09,0,0,Cloudy,172,162
+2024-08-18,101,Tea Powder,Beverages,125.87,0,0,Sunny,221,180
+2024-08-19,102,Rice,Grains,94.44,0,0,Rainy,211,193
+2024-08-20,105,Milk,Dairy,113.05,1,0,Sunny,227,193
+2024-08-21,103,Tea Powder,Beverages,38.31,0,0,Cloudy,227,195
+2024-08-22,103,Eggs,Poultry,151.91,1,0,Sunny,143,119
+2024-08-23,103,Potato,Vegetables,134.39,0,0,Sunny,76,53
+2024-08-24,104,Coffee,Beverages,127.3,0,0,Sunny,71,54
+2024-08-25,101,Sugar,Grocery,125.96,1,0,Rainy,153,133
+2024-08-26,101,Tomato,Vegetables,139.41,0,0,Cloudy,234,189
+2024-08-27,102,Curd,Dairy,101.87,1,0,Sunny,108,86
+2024-08-28,101,Tomato,Vegetables,131.22,0,0,Rainy,53,34
+2024-08-29,102,Onion,Vegetables,88.1,1,1,Sunny,191,145
+2024-08-30,101,Curd,Dairy,62.21,1,0,Rainy,213,185
+2024-08-31,103,Curd,Dairy,38.44,0,0,Sunny,170,127
+2024-09-01,103,Rice,Grains,51.18,0,0,Cloudy,199,179
+2024-09-02,102,Sugar,Grocery,58.81,0,0,Sunny,127,83
+2024-09-03,101,Tomato,Vegetables,142.08,0,0,Cloudy,71,43
+2024-09-04,104,Curd,Dairy,147.62,0,0,Rainy,161,116
+2024-09-05,104,Milk,Dairy,86.23,0,0,Cloudy,43,32
+2024-09-06,102,Tea Powder,Beverages,162.07,0,0,Rainy,98,86
+2024-09-07,103,Eggs,Poultry,137.2,1,0,Sunny,169,137
+2024-09-08,105,Biscuits,Snacks,73.38,0,0,Sunny,75,50
+2024-09-09,104,Sugar,Grocery,28.37,0,0,Sunny,184,155
+2024-09-10,105,Milk,Dairy,186.16,0,0,Rainy,133,123
+2024-09-11,101,Potato,Vegetables,137.6,0,0,Cloudy,56,35
+2024-09-12,102,Eggs,Poultry,40.27,0,0,Cloudy,115,85
+2024-09-13,102,Wheat Flour,Grains,188.02,0,0,Rainy,89,74
+2024-09-14,104,Milk,Dairy,159.39,0,0,Rainy,115,68
+2024-09-15,103,Wheat Flour,Grains,129.31,0,0,Rainy,115,99
+2024-09-16,102,Curd,Dairy,165.56,0,0,Cloudy,209,182
+2024-09-17,105,Biscuits,Snacks,195.37,0,0,Sunny,115,73
+2024-09-18,105,Curd,Dairy,125.21,0,0,Rainy,211,199
+2024-09-19,102,Milk,Dairy,85.75,0,0,Sunny,68,44
+2024-09-20,104,Curd,Dairy,25.19,1,0,Sunny,223,185
+2024-09-21,104,Tea Powder,Beverages,171.78,0,0,Rainy,198,170
+2024-09-22,103,Noodles,Snacks,21.66,1,0,Rainy,267,227
+2024-09-23,101,Onion,Vegetables,66.5,0,0,Sunny,191,175
+2024-09-24,104,Tea Powder,Beverages,127.43,0,0,Sunny,109,71
+2024-09-25,104,Curd,Dairy,134.59,1,0,Sunny,145,101
+2024-09-26,105,Tomato,Vegetables,109.85,0,0,Sunny,185,149
+2024-09-27,105,Bread,Bakery,13.65,0,0,Rainy,106,84
+2024-09-28,105,Bread,Bakery,168.52,0,0,Sunny,224,179
+2024-09-29,105,Rice,Grains,30.85,0,0,Cloudy,58,45
+2024-09-30,105,Wheat Flour,Grains,71.69,1,0,Sunny,257,219
+2024-10-01,101,Eggs,Poultry,84.55,1,0,Sunny,218,208
+2024-10-02,104,Wheat Flour,Grains,93.14,0,0,Rainy,77,40
+2024-10-03,101,Cooking Oil,Grocery,104.14,0,0,Sunny,139,106
+2024-10-04,105,Coffee,Beverages,38.53,1,0,Sunny,136,126
+2024-10-05,102,Coffee,Beverages,162.4,0,0,Sunny,223,178
+2024-10-06,103,Cooking Oil,Grocery,194.44,1,0,Cloudy,58,44
+2024-10-07,104,Biscuits,Snacks,167.8,0,0,Cloudy,140,100
+2024-10-08,103,Onion,Vegetables,156.15,0,0,Rainy,113,68
+2024-10-09,102,Biscuits,Snacks,59.54,0,1,Cloudy,74,44
+2024-10-10,104,Curd,Dairy,65.64,1,0,Sunny,69,50
+2024-10-11,104,Noodles,Snacks,31.05,0,0,Cloudy,164,133
+2024-10-12,101,Curd,Dairy,55.73,0,0,Rainy,169,139
+2024-10-13,102,Milk,Dairy,137.58,0,0,Sunny,190,168
+2024-10-14,104,Biscuits,Snacks,97.5,1,0,Cloudy,156,125
+2024-10-15,105,Cooking Oil,Grocery,61.17,0,0,Rainy,235,199
+2024-10-16,103,Wheat Flour,Grains,50.57,0,0,Sunny,226,184
+2024-10-17,104,Onion,Vegetables,126.27,0,0,Rainy,164,130
+2024-10-18,104,Bread,Bakery,40.41,0,0,Sunny,36,24
+2024-10-19,103,Rice,Grains,62.8,0,0,Rainy,59,29
+2024-10-20,101,Biscuits,Snacks,127.04,0,0,Sunny,214,183
+2024-10-21,101,Sugar,Grocery,154.59,0,0,Rainy,210,181
+2024-10-22,105,Cooking Oil,Grocery,153.69,1,0,Cloudy,184,171
+2024-10-23,105,Curd,Dairy,158.28,0,0,Rainy,122,73
+2024-10-24,105,Tomato,Vegetables,10.61,0,0,Sunny,65,39
+2024-10-25,102,Tomato,Vegetables,176.11,0,0,Sunny,87,74
+2024-10-26,104,Onion,Vegetables,124.66,0,0,Cloudy,107,79
+2024-10-27,102,Rice,Grains,130.93,0,0,Rainy,176,136
+2024-10-28,101,Curd,Dairy,108.28,0,0,Cloudy,202,165
+2024-10-29,101,Cooking Oil,Grocery,155.65,1,0,Sunny,72,43
+2024-10-30,101,Noodles,Snacks,32.48,0,0,Cloudy,134,109
+2024-10-31,103,Bread,Bakery,45.05,0,0,Sunny,171,132
+2024-11-01,105,Biscuits,Snacks,121.43,0,1,Cloudy,225,181
+2024-11-02,105,Biscuits,Snacks,52.85,0,0,Sunny,107,93
+2024-11-03,103,Curd,Dairy,35.36,0,0,Rainy,181,148
+2024-11-04,104,Potato,Vegetables,11.34,0,0,Sunny,205,171
+2024-11-05,104,Curd,Dairy,12.55,0,0,Rainy,198,154
+2024-11-06,102,Tomato,Vegetables,182.19,0,0,Rainy,107,89
+2024-11-07,101,Coffee,Beverages,172.09,0,0,Cloudy,53,40
+2024-11-08,103,Wheat Flour,Grains,88.11,0,0,Rainy,200,167
+2024-11-09,101,Noodles,Snacks,177.61,0,0,Rainy,224,194
+2024-11-10,103,Wheat Flour,Grains,37.54,1,0,Sunny,188,154
+2024-11-11,105,Bread,Bakery,125.62,0,0,Rainy,162,146
+2024-11-12,104,Eggs,Poultry,116.63,0,0,Rainy,110,62
+2024-11-13,101,Eggs,Poultry,114.28,0,0,Rainy,123,93
+2024-11-14,103,Bread,Bakery,189.68,1,0,Rainy,212,164
+2024-11-15,102,Eggs,Poultry,65.21,1,0,Cloudy,179,138
+2024-11-16,105,Tomato,Vegetables,175.71,0,0,Rainy,129,98
+2024-11-17,104,Curd,Dairy,175.41,0,0,Rainy,56,45
+2024-11-18,104,Potato,Vegetables,27.89,0,0,Rainy,73,25
+2024-11-19,103,Curd,Dairy,95.82,0,0,Sunny,51,30
+2024-11-20,105,Sugar,Grocery,27.87,0,0,Sunny,109,91
+2024-11-21,104,Noodles,Snacks,47.21,1,0,Rainy,195,179
+2024-11-22,101,Milk,Dairy,78.99,1,0,Rainy,185,168
+2024-11-23,103,Bread,Bakery,149.2,1,0,Rainy,89,71
+2024-11-24,105,Tea Powder,Beverages,150.55,0,1,Sunny,94,55
+2024-11-25,103,Coffee,Beverages,71.37,1,1,Cloudy,157,123
+2024-11-26,105,Milk,Dairy,110.21,1,0,Rainy,95,48
+2024-11-27,104,Wheat Flour,Grains,31.04,1,1,Rainy,180,162
+2024-11-28,102,Bread,Bakery,58.32,1,0,Rainy,97,60
+2024-11-29,101,Onion,Vegetables,26.56,1,0,Rainy,117,90
+2024-11-30,105,Sugar,Grocery,126.62,0,0,Sunny,147,127
+2024-12-01,102,Biscuits,Snacks,196.03,0,0,Rainy,234,197
+2024-12-02,103,Noodles,Snacks,43.23,1,0,Cloudy,77,43
+2024-12-03,105,Noodles,Snacks,68.01,0,0,Sunny,88,65
+2024-12-04,102,Curd,Dairy,175.53,1,0,Sunny,196,154
+2024-12-05,104,Eggs,Poultry,137.44,0,0,Rainy,135,91
+2024-12-06,102,Milk,Dairy,195.59,0,0,Sunny,153,121
+2024-12-07,103,Eggs,Poultry,173.08,0,1,Rainy,91,62
+2024-12-08,101,Coffee,Beverages,192.93,1,0,Cloudy,81,58
+2024-12-09,101,Onion,Vegetables,143.7,0,0,Rainy,125,83
+2024-12-10,103,Onion,Vegetables,63.93,1,0,Sunny,156,117
+2024-12-11,105,Potato,Vegetables,19.15,1,0,Sunny,180,149
+2024-12-12,101,Potato,Vegetables,197.92,0,0,Rainy,234,195
+2024-12-13,105,Tea Powder,Beverages,120.73,1,0,Cloudy,137,108
+2024-12-14,101,Bread,Bakery,123.81,0,0,Sunny,131,87
+2024-12-15,104,Rice,Grains,22.29,1,0,Cloudy,139,115
+2024-12-16,103,Potato,Vegetables,74.75,0,0,Sunny,86,57
+2024-12-17,104,Potato,Vegetables,143.5,0,0,Rainy,204,192
+2024-12-18,101,Eggs,Poultry,59.91,0,0,Sunny,123,91
+2024-12-19,102,Eggs,Poultry,23.48,0,0,Rainy,63,46
+2024-12-20,103,Milk,Dairy,62.59,1,0,Sunny,230,207
+2024-12-21,101,Milk,Dairy,95.02,0,0,Sunny,82,65
+2024-12-22,101,Cooking Oil,Grocery,170.35,0,0,Sunny,99,81
+2024-12-23,103,Onion,Vegetables,26.55,0,0,Cloudy,234,186
+2024-12-24,105,Coffee,Beverages,138.33,0,0,Cloudy,69,20
+2024-12-25,104,Tea Powder,Beverages,148.67,1,0,Sunny,235,200
+2024-12-26,105,Tomato,Vegetables,191.27,1,0,Rainy,246,214
+2024-12-27,101,Rice,Grains,124.72,0,0,Rainy,191,146
+2024-12-28,101,Wheat Flour,Grains,27.53,0,0,Sunny,119,95
+2024-12-29,103,Potato,Vegetables,188.93,0,0,Rainy,116,94
+2024-12-30,104,Sugar,Grocery,105.41,0,0,Cloudy,51,22
+2024-01-01,102,Eggs,Poultry,32.91,1,0,Rainy,141,120
+2024-01-02,105,Milk,Dairy,95.28,0,0,Sunny,121,81
+2024-01-03,103,Potato,Vegetables,148.54,0,0,Rainy,210,165
+2024-01-04,104,Milk,Dairy,24.75,0,0,Rainy,170,127
+2024-01-05,103,Milk,Dairy,95.52,0,0,Cloudy,108,67
+2024-01-06,102,Sugar,Grocery,80.31,0,0,Cloudy,221,175
+2024-01-07,105,Tomato,Vegetables,37.09,1,0,Cloudy,222,185
+2024-01-08,101,Milk,Dairy,74.71,0,0,Sunny,71,57
+2024-01-09,104,Onion,Vegetables,79.27,0,1,Sunny,161,147
+2024-01-10,103,Biscuits,Snacks,15.23,0,1,Rainy,254,218
+2024-01-11,102,Sugar,Grocery,85.13,0,0,Sunny,187,141
+2024-01-12,104,Sugar,Grocery,81.21,0,0,Rainy,170,132
+2024-01-13,104,Coffee,Beverages,125.31,0,0,Rainy,134,88
+2024-01-14,103,Potato,Vegetables,115.21,0,0,Cloudy,193,150
+2024-01-15,104,Coffee,Beverages,46.98,0,0,Sunny,206,158
+2024-01-16,105,Curd,Dairy,75.98,0,0,Cloudy,173,130
+2024-01-17,101,Cooking Oil,Grocery,49.39,1,0,Rainy,219,191
+2024-01-18,104,Bread,Bakery,148.86,0,0,Sunny,165,137
+2024-01-19,104,Noodles,Snacks,193.17,1,0,Sunny,208,188
+2024-01-20,102,Tomato,Vegetables,33.72,1,0,Rainy,66,51
+2024-01-21,102,Rice,Grains,190.33,0,0,Rainy,141,121
+2024-01-22,103,Rice,Grains,116.92,0,0,Sunny,221,198
+2024-01-23,105,Cooking Oil,Grocery,87.44,1,0,Cloudy,220,202
+2024-01-24,103,Onion,Vegetables,172.25,0,0,Cloudy,110,88
+2024-01-25,105,Noodles,Snacks,129.05,1,0,Rainy,232,220
+2024-01-26,101,Eggs,Poultry,110.17,0,0,Rainy,215,171
+2024-01-27,102,Onion,Vegetables,110.43,1,1,Rainy,216,167
+2024-01-28,101,Tomato,Vegetables,10.44,0,0,Sunny,208,162
+2024-01-29,101,Coffee,Beverages,153.15,1,0,Cloudy,247,203
+2024-01-30,104,Wheat Flour,Grains,29.84,0,0,Rainy,217,177
+2024-01-31,105,Eggs,Poultry,68.17,0,0,Sunny,81,53
+2024-02-01,102,Cooking Oil,Grocery,175.1,0,0,Rainy,168,143
+2024-02-02,104,Eggs,Poultry,19.54,0,0,Cloudy,101,53
+2024-02-03,105,Milk,Dairy,162.66,1,0,Cloudy,140,92
+2024-02-04,105,Rice,Grains,114.31,0,0,Cloudy,72,38
+2024-02-05,102,Eggs,Poultry,45.69,1,0,Rainy,122,93
+2024-02-06,104,Wheat Flour,Grains,55.97,1,0,Cloudy,130,98
+2024-02-07,102,Onion,Vegetables,61.57,0,0,Rainy,166,146
+2024-02-08,105,Potato,Vegetables,152.24,0,0,Rainy,200,173
+2024-02-09,105,Eggs,Poultry,144.33,0,0,Sunny,229,191
+2024-02-10,102,Tea Powder,Beverages,29.36,0,0,Cloudy,204,191
+2024-02-11,104,Curd,Dairy,182.37,1,0,Rainy,264,218
+2024-02-12,101,Rice,Grains,140.53,0,0,Cloudy,158,139
+2024-02-13,104,Noodles,Snacks,41.72,1,0,Sunny,76,50
+2024-02-14,103,Curd,Dairy,143.48,0,0,Cloudy,205,159
+2024-02-15,103,Sugar,Grocery,29.91,0,0,Sunny,93,66
+2024-02-16,102,Biscuits,Snacks,156.45,0,0,Sunny,205,160
+2024-02-17,101,Noodles,Snacks,146.73,0,0,Rainy,161,129
+2024-02-18,103,Coffee,Beverages,16.83,0,1,Rainy,77,62
+2024-02-19,104,Tea Powder,Beverages,19.92,0,0,Sunny,84,40
+2024-02-20,105,Coffee,Beverages,21.04,0,0,Cloudy,115,93
+2024-02-21,102,Bread,Bakery,183.1,1,0,Rainy,236,202
+2024-02-22,103,Milk,Dairy,86.82,0,0,Sunny,217,172
+2024-02-23,101,Sugar,Grocery,108.62,0,0,Cloudy,160,123
+2024-02-24,101,Sugar,Grocery,172.85,0,0,Cloudy,227,181
+2024-02-25,102,Eggs,Poultry,92.75,0,0,Cloudy,47,26
+2024-02-26,101,Cooking Oil,Grocery,135.97,0,0,Cloudy,199,179
+2024-02-27,103,Onion,Vegetables,158.81,1,0,Rainy,220,171
+2024-02-28,104,Milk,Dairy,144.93,1,0,Sunny,246,211
+2024-02-29,103,Curd,Dairy,191.98,1,0,Rainy,223,182
+2024-03-01,102,Tea Powder,Beverages,157.62,0,0,Cloudy,79,45
+2024-03-02,104,Sugar,Grocery,69.88,0,1,Cloudy,146,99
+2024-03-03,102,Onion,Vegetables,147.75,0,0,Rainy,59,45
+2024-03-04,103,Curd,Dairy,129.88,0,0,Rainy,75,34
+2024-03-05,102,Coffee,Beverages,190.32,1,0,Rainy,136,117
+2024-03-06,104,Biscuits,Snacks,92.24,0,0,Sunny,169,127
+2024-03-07,101,Rice,Grains,196.43,1,0,Rainy,68,55
+2024-03-08,101,Milk,Dairy,104.66,0,1,Rainy,130,110
+2024-03-09,102,Bread,Bakery,93.03,0,0,Rainy,188,173
+2024-03-10,103,Curd,Dairy,167.58,1,0,Sunny,107,82
+2024-03-11,104,Wheat Flour,Grains,193.74,0,0,Rainy,123,113
+2024-03-12,105,Cooking Oil,Grocery,136.65,0,0,Rainy,123,105
+2024-03-13,103,Bread,Bakery,11.72,0,1,Rainy,253,204
+2024-03-14,101,Wheat Flour,Grains,107.79,1,0,Cloudy,144,132
+2024-03-15,103,Tea Powder,Beverages,135.86,0,0,Cloudy,63,53
+2024-03-16,103,Potato,Vegetables,154.59,0,0,Sunny,166,118
+2024-03-17,104,Cooking Oil,Grocery,62.35,0,1,Sunny,152,125
+2024-03-18,102,Curd,Dairy,170.98,1,0,Cloudy,118,98
+2024-03-19,105,Potato,Vegetables,17.4,0,0,Rainy,226,188
+2024-03-20,104,Curd,Dairy,120.51,0,0,Cloudy,73,45
+2024-03-21,105,Coffee,Beverages,77.08,1,1,Sunny,218,186
+2024-03-22,103,Sugar,Grocery,178.89,0,0,Sunny,179,131
+2024-03-23,103,Biscuits,Snacks,49.34,0,0,Cloudy,194,184
+2024-03-24,105,Milk,Dairy,28.06,1,0,Rainy,96,63
+2024-03-25,104,Sugar,Grocery,166.71,0,0,Sunny,56,42
+2024-03-26,104,Noodles,Snacks,34.29,1,0,Sunny,108,93
+2024-03-27,105,Bread,Bakery,147.39,0,0,Sunny,53,22
+2024-03-28,101,Noodles,Snacks,46.31,0,0,Cloudy,192,160
+2024-03-29,103,Sugar,Grocery,67.56,0,0,Cloudy,190,145
+2024-03-30,103,Tomato,Vegetables,51.89,1,0,Sunny,89,70
+2024-03-31,101,Cooking Oil,Grocery,61.11,0,0,Rainy,49,36
+2024-04-01,101,Curd,Dairy,130.11,0,0,Sunny,115,70
+2024-04-02,103,Rice,Grains,187.26,1,0,Cloudy,72,40
+2024-04-03,101,Sugar,Grocery,148.51,1,0,Cloudy,134,112
+2024-04-04,101,Eggs,Poultry,73.77,1,0,Cloudy,125,115
+2024-04-05,101,Rice,Grains,82.3,0,0,Rainy,146,102
+2024-04-06,104,Onion,Vegetables,161.53,0,0,Cloudy,116,78
+2024-04-07,101,Milk,Dairy,144.18,0,0,Sunny,71,46
+2024-04-08,104,Eggs,Poultry,32.51,1,0,Cloudy,138,119
+2024-04-09,103,Potato,Vegetables,39.88,0,0,Rainy,122,76
+2024-04-10,103,Onion,Vegetables,57.59,0,0,Cloudy,225,198
+2024-04-11,105,Curd,Dairy,138.06,0,0,Rainy,108,94
+2024-04-12,105,Cooking Oil,Grocery,88.21,1,0,Rainy,199,157
+2024-04-13,102,Biscuits,Snacks,25.94,0,0,Cloudy,114,66
+2024-04-14,103,Curd,Dairy,196.59,1,0,Cloudy,205,167
+2024-04-15,101,Onion,Vegetables,198.17,0,1,Sunny,205,170
+2024-04-16,104,Biscuits,Snacks,108.55,0,1,Sunny,110,96
+2024-04-17,103,Wheat Flour,Grains,143.87,0,0,Cloudy,169,150
+2024-04-18,102,Wheat Flour,Grains,101.78,0,0,Rainy,238,190
+2024-04-19,104,Cooking Oil,Grocery,24.36,1,0,Rainy,175,147
+2024-04-20,103,Curd,Dairy,27.5,0,0,Rainy,177,153
+2024-04-21,103,Cooking Oil,Grocery,138.44,1,0,Sunny,150,139
+2024-04-22,103,Coffee,Beverages,43.08,0,0,Sunny,199,169
+2024-04-23,104,Cooking Oil,Grocery,156.74,0,0,Sunny,145,132
+2024-04-24,105,Tomato,Vegetables,58.09,0,1,Sunny,121,80
+2024-04-25,102,Eggs,Poultry,195.63,0,0,Rainy,212,182
+2024-04-26,101,Noodles,Snacks,163.37,1,0,Cloudy,229,194
+2024-04-27,102,Milk,Dairy,122.0,0,0,Rainy,235,187
+2024-04-28,101,Rice,Grains,165.49,0,1,Cloudy,158,144
+2024-04-29,102,Cooking Oil,Grocery,57.04,0,0,Cloudy,200,180
+2024-04-30,103,Wheat Flour,Grains,80.72,0,0,Cloudy,205,183
+2024-05-01,103,Onion,Vegetables,48.05,0,0,Cloudy,107,92
+2024-05-02,105,Cooking Oil,Grocery,112.28,0,0,Rainy,183,156
+2024-05-03,104,Onion,Vegetables,159.6,0,0,Cloudy,232,187
+2024-05-04,103,Wheat Flour,Grains,133.37,1,0,Rainy,74,43
+2024-05-05,101,Tomato,Vegetables,20.67,0,1,Cloudy,101,89
+2024-05-06,105,Biscuits,Snacks,12.18,0,1,Sunny,186,167
+2024-05-07,103,Tea Powder,Beverages,136.2,1,0,Cloudy,118,108
+2024-05-08,105,Curd,Dairy,185.67,0,0,Sunny,113,80
+2024-05-09,104,Potato,Vegetables,167.34,0,0,Sunny,177,129
+2024-05-10,103,Rice,Grains,70.54,1,0,Sunny,109,78
+2024-05-11,103,Potato,Vegetables,173.18,0,0,Cloudy,208,177
+2024-05-12,104,Potato,Vegetables,40.47,0,0,Rainy,163,131
+2024-05-13,104,Coffee,Beverages,41.4,0,0,Rainy,76,37
+2024-05-14,103,Eggs,Poultry,112.86,0,0,Rainy,160,141
+2024-05-15,103,Noodles,Snacks,30.02,0,0,Cloudy,161,137
+2024-05-16,101,Biscuits,Snacks,192.37,0,0,Cloudy,50,38
+2024-05-17,103,Sugar,Grocery,88.25,1,0,Rainy,190,180
+2024-05-18,105,Wheat Flour,Grains,14.21,1,0,Sunny,244,196
+2024-05-19,103,Onion,Vegetables,141.49,0,0,Sunny,74,26
+2024-05-20,105,Bread,Bakery,157.53,0,0,Cloudy,174,150
+2024-05-21,104,Coffee,Beverages,129.4,0,0,Sunny,102,92
+2024-05-22,101,Coffee,Beverages,166.06,1,0,Cloudy,224,196
+2024-05-23,101,Milk,Dairy,172.45,1,0,Sunny,196,185
+2024-05-24,104,Onion,Vegetables,176.7,0,0,Cloudy,162,135
+2024-05-25,103,Wheat Flour,Grains,107.54,1,0,Sunny,134,106
+2024-05-26,104,Milk,Dairy,76.6,0,0,Rainy,99,79
+2024-05-27,101,Sugar,Grocery,76.49,1,0,Rainy,213,176
+2024-05-28,104,Noodles,Snacks,162.85,1,0,Sunny,193,175
+2024-05-29,104,Sugar,Grocery,114.13,0,0,Rainy,164,118
+2024-05-30,104,Milk,Dairy,127.89,1,0,Sunny,211,173
+2024-05-31,104,Sugar,Grocery,182.56,1,0,Rainy,122,101
+2024-06-01,101,Sugar,Grocery,88.84,1,0,Cloudy,90,79
+2024-06-02,102,Biscuits,Snacks,175.04,1,0,Sunny,62,41
+2024-06-03,101,Milk,Dairy,166.15,0,0,Rainy,197,185
+2024-06-04,102,Biscuits,Snacks,52.76,0,0,Sunny,151,129
+2024-06-05,104,Cooking Oil,Grocery,123.11,0,0,Cloudy,57,42
+2024-06-06,105,Onion,Vegetables,26.79,0,0,Sunny,113,82
+2024-06-07,102,Eggs,Poultry,88.9,1,0,Rainy,230,215
+2024-06-08,105,Potato,Vegetables,180.6,1,0,Sunny,196,185
+2024-06-09,104,Onion,Vegetables,57.31,0,0,Cloudy,199,159
+2024-06-10,105,Cooking Oil,Grocery,163.27,1,1,Cloudy,111,67
+2024-06-11,104,Curd,Dairy,179.43,1,0,Rainy,131,87
+2024-06-12,103,Eggs,Poultry,12.73,1,0,Cloudy,150,138
+2024-06-13,105,Bread,Bakery,174.24,0,0,Sunny,174,146
+2024-06-14,103,Cooking Oil,Grocery,138.46,0,0,Cloudy,172,129
+2024-06-15,104,Tomato,Vegetables,127.52,0,0,Sunny,82,69
+2024-06-16,103,Eggs,Poultry,162.84,1,0,Cloudy,221,185
+2024-06-17,101,Tomato,Vegetables,174.09,0,1,Sunny,127,93
+2024-06-18,104,Potato,Vegetables,23.26,0,0,Cloudy,211,162
+2024-06-19,102,Tea Powder,Beverages,18.05,0,0,Rainy,209,167
+2024-06-20,103,Tomato,Vegetables,42.57,0,0,Rainy,210,175
+2024-06-21,104,Biscuits,Snacks,177.51,0,0,Rainy,75,55
+2024-06-22,102,Onion,Vegetables,28.03,0,0,Sunny,203,177
+2024-06-23,105,Curd,Dairy,177.38,1,0,Cloudy,251,215
+2024-06-24,104,Bread,Bakery,162.01,1,0,Cloudy,102,76
+2024-06-25,104,Noodles,Snacks,124.58,0,1,Sunny,206,158
+2024-06-26,105,Bread,Bakery,195.32,1,0,Rainy,206,186
+2024-06-27,102,Wheat Flour,Grains,23.5,0,0,Rainy,203,179
+2024-06-28,103,Bread,Bakery,110.68,1,0,Cloudy,166,149
+2024-06-29,104,Coffee,Beverages,54.18,0,0,Sunny,166,144
+2024-06-30,102,Curd,Dairy,50.0,1,0,Rainy,90,70
+2024-07-01,103,Tea Powder,Beverages,127.27,0,0,Rainy,223,191
+2024-07-02,102,Rice,Grains,93.93,1,0,Cloudy,79,48
+2024-07-03,102,Coffee,Beverages,75.94,0,1,Sunny,73,49
+2024-07-04,103,Noodles,Snacks,34.01,0,0,Rainy,133,111
+2024-07-05,101,Potato,Vegetables,103.59,0,0,Cloudy,94,67
+2024-07-06,105,Tomato,Vegetables,142.72,0,0,Sunny,146,100
+2024-07-07,104,Eggs,Poultry,117.87,0,0,Cloudy,75,58
+2024-07-08,103,Potato,Vegetables,150.9,0,0,Sunny,187,175
+2024-07-09,101,Coffee,Beverages,87.25,1,0,Rainy,68,45
+2024-07-10,105,Milk,Dairy,188.39,1,0,Cloudy,142,108
+2024-07-11,104,Noodles,Snacks,51.9,0,0,Cloudy,61,32
+2024-07-12,105,Curd,Dairy,152.55,0,0,Cloudy,69,36
+2024-07-13,102,Sugar,Grocery,55.05,1,1,Cloudy,187,165
+2024-07-14,102,Tomato,Vegetables,11.22,1,0,Cloudy,223,184
+2024-07-15,105,Tomato,Vegetables,187.68,0,0,Rainy,220,190
+2024-07-16,101,Biscuits,Snacks,48.85,0,0,Cloudy,218,199
+2024-07-17,101,Tea Powder,Beverages,105.24,0,0,Sunny,89,71
+2024-07-18,104,Eggs,Poultry,199.32,1,0,Sunny,192,175
+2024-07-19,103,Cooking Oil,Grocery,42.96,0,0,Rainy,206,158
+2024-07-20,105,Cooking Oil,Grocery,133.79,0,0,Sunny,219,187
+2024-07-21,101,Onion,Vegetables,83.59,0,0,Cloudy,240,196
+2024-07-22,103,Milk,Dairy,75.57,0,1,Cloudy,174,137
+2024-07-23,105,Cooking Oil,Grocery,126.18,0,0,Rainy,147,134
+2024-07-24,101,Eggs,Poultry,62.72,0,1,Rainy,184,139
+2024-07-25,103,Tomato,Vegetables,92.77,1,0,Rainy,77,67
+2024-07-26,104,Sugar,Grocery,75.24,1,1,Rainy,256,220
+2024-07-27,105,Potato,Vegetables,55.6,1,0,Cloudy,107,64
+2024-07-28,104,Milk,Dairy,56.87,0,0,Rainy,142,123
+2024-07-29,103,Milk,Dairy,181.83,1,0,Sunny,179,144
+2024-07-30,104,Noodles,Snacks,86.46,1,0,Cloudy,136,126
+2024-07-31,104,Eggs,Poultry,46.22,0,0,Sunny,227,196
+2024-08-01,102,Bread,Bakery,149.64,0,0,Cloudy,153,129
+2024-08-02,101,Biscuits,Snacks,130.13,0,0,Rainy,168,136
+2024-08-03,103,Curd,Dairy,120.47,0,0,Cloudy,78,59
+2024-08-04,102,Potato,Vegetables,189.11,0,0,Sunny,120,74
+2024-08-05,102,Onion,Vegetables,27.51,0,0,Cloudy,162,123
+2024-08-06,105,Cooking Oil,Grocery,111.14,0,0,Cloudy,181,144
+2024-08-07,102,Sugar,Grocery,160.78,0,0,Cloudy,84,50
+2024-08-08,101,Tea Powder,Beverages,109.48,0,1,Sunny,234,204
+2024-08-09,101,Noodles,Snacks,165.93,0,0,Rainy,81,46
+2024-08-10,103,Coffee,Beverages,26.09,0,0,Rainy,152,129
+2024-08-11,101,Noodles,Snacks,36.52,0,0,Sunny,222,178
+2024-08-12,102,Tea Powder,Beverages,32.54,1,0,Sunny,79,65
+2024-08-13,104,Sugar,Grocery,87.47,0,0,Rainy,59,36
+2024-08-14,103,Biscuits,Snacks,23.01,0,0,Cloudy,208,182
+2024-08-15,105,Milk,Dairy,77.39,0,0,Sunny,180,164
+2024-08-16,102,Cooking Oil,Grocery,192.83,0,0,Rainy,170,147
+2024-08-17,104,Bread,Bakery,23.32,0,0,Cloudy,176,163
+2024-08-18,103,Coffee,Beverages,51.82,0,0,Cloudy,196,178
+2024-08-19,102,Tomato,Vegetables,51.88,1,1,Cloudy,204,179
+2024-08-20,105,Milk,Dairy,27.36,0,0,Sunny,229,186
+2024-08-21,105,Cooking Oil,Grocery,179.78,0,0,Rainy,140,127
+2024-08-22,101,Coffee,Beverages,183.86,0,0,Rainy,37,25
+2024-08-23,101,Sugar,Grocery,11.21,1,1,Sunny,228,187
+2024-08-24,103,Eggs,Poultry,165.88,0,0,Rainy,40,22
+2024-08-25,101,Tea Powder,Beverages,46.32,0,0,Cloudy,124,92
+2024-08-26,101,Sugar,Grocery,128.32,0,0,Cloudy,218,175
+2024-08-27,101,Coffee,Beverages,117.43,0,0,Rainy,116,77
+2024-08-28,102,Tomato,Vegetables,162.94,0,0,Rainy,138,118
+2024-08-29,102,Cooking Oil,Grocery,167.73,1,0,Sunny,142,115
+2024-08-30,105,Eggs,Poultry,50.6,0,0,Cloudy,134,109
+2024-08-31,104,Eggs,Poultry,158.51,0,0,Rainy,109,96
+2024-09-01,104,Tomato,Vegetables,11.19,0,0,Cloudy,53,31
+2024-09-02,105,Biscuits,Snacks,41.03,0,0,Sunny,134,109
+2024-09-03,102,Curd,Dairy,95.51,0,0,Rainy,136,90
+2024-09-04,105,Coffee,Beverages,73.54,0,0,Cloudy,155,125
+2024-09-05,104,Bread,Bakery,154.43,0,0,Rainy,180,149
+2024-09-06,102,Wheat Flour,Grains,20.77,0,0,Cloudy,198,160
+2024-09-07,103,Curd,Dairy,178.36,1,0,Cloudy,233,186
+2024-09-08,102,Eggs,Poultry,176.27,1,0,Rainy,73,44
+2024-09-09,104,Tomato,Vegetables,150.21,0,0,Sunny,75,53
+2024-09-10,103,Sugar,Grocery,94.46,0,0,Rainy,144,104
+2024-09-11,102,Milk,Dairy,197.18,1,0,Rainy,132,99
+2024-09-12,103,Rice,Grains,105.14,0,0,Cloudy,117,107
+2024-09-13,104,Cooking Oil,Grocery,115.68,1,0,Rainy,160,134
+2024-09-14,102,Rice,Grains,103.52,0,0,Sunny,182,149
+2024-09-15,103,Curd,Dairy,29.54,0,1,Cloudy,58,46
+2024-09-16,104,Sugar,Grocery,179.02,1,0,Rainy,98,69
+2024-09-17,101,Eggs,Poultry,37.25,0,0,Rainy,142,96
+2024-09-18,103,Eggs,Poultry,34.89,0,0,Cloudy,85,60
+2024-09-19,104,Wheat Flour,Grains,44.86,0,0,Sunny,127,109
+2024-09-20,101,Sugar,Grocery,25.5,0,0,Rainy,243,198
+2024-09-21,105,Onion,Vegetables,103.59,0,0,Rainy,55,34
+2024-09-22,105,Bread,Bakery,119.61,0,0,Rainy,198,165
+2024-09-23,104,Biscuits,Snacks,162.04,1,0,Rainy,267,222
+2024-09-24,101,Eggs,Poultry,109.84,0,1,Sunny,252,207
+2024-09-25,103,Curd,Dairy,189.73,0,0,Cloudy,217,168
+2024-09-26,105,Milk,Dairy,122.76,0,0,Sunny,129,106
+2024-09-27,104,Coffee,Beverages,75.12,0,0,Sunny,131,117
+2024-09-28,103,Coffee,Beverages,179.91,0,0,Rainy,156,116
+2024-09-29,105,Milk,Dairy,77.75,0,0,Cloudy,68,54
+2024-09-30,105,Potato,Vegetables,115.09,1,0,Rainy,144,108
+2024-10-01,103,Potato,Vegetables,84.08,0,0,Cloudy,211,176
+2024-10-02,101,Milk,Dairy,179.35,0,0,Sunny,111,100
+2024-10-03,103,Coffee,Beverages,173.32,0,0,Sunny,196,182
+2024-10-04,104,Cooking Oil,Grocery,32.72,0,0,Cloudy,85,38
+2024-10-05,104,Cooking Oil,Grocery,127.64,0,0,Rainy,102,71
+2024-10-06,102,Cooking Oil,Grocery,47.29,0,1,Cloudy,207,185
+2024-10-07,104,Tea Powder,Beverages,156.59,0,0,Cloudy,65,30
+2024-10-08,104,Sugar,Grocery,165.81,0,0,Rainy,169,132
+2024-10-09,103,Rice,Grains,195.64,0,0,Cloudy,135,122
+2024-10-10,105,Potato,Vegetables,143.08,1,0,Cloudy,237,204
+2024-10-11,104,Potato,Vegetables,195.28,1,0,Rainy,155,114
+2024-10-12,105,Rice,Grains,138.46,0,0,Sunny,79,42
+2024-10-13,101,Cooking Oil,Grocery,194.17,0,0,Cloudy,206,183
+2024-10-14,104,Biscuits,Snacks,21.61,0,0,Rainy,146,122
+2024-10-15,105,Biscuits,Snacks,177.82,0,0,Cloudy,130,83
+2024-10-16,101,Tomato,Vegetables,88.84,1,0,Sunny,132,113
+2024-10-17,101,Potato,Vegetables,124.34,0,0,Sunny,194,181
+2024-10-18,102,Rice,Grains,127.79,0,0,Cloudy,71,54
+2024-10-19,103,Coffee,Beverages,58.31,0,0,Cloudy,74,51
+2024-10-20,103,Potato,Vegetables,85.3,0,0,Cloudy,63,50
+2024-10-21,101,Bread,Bakery,25.32,1,0,Cloudy,210,171
+2024-10-22,102,Biscuits,Snacks,69.85,1,1,Rainy,100,65
+2024-10-23,103,Tomato,Vegetables,71.88,0,0,Rainy,147,120
+2024-10-24,105,Noodles,Snacks,199.17,0,0,Rainy,80,41
+2024-10-25,101,Cooking Oil,Grocery,74.95,1,0,Sunny,180,156
+2024-10-26,103,Wheat Flour,Grains,132.35,0,0,Cloudy,231,185
+2024-10-27,102,Sugar,Grocery,94.09,0,0,Cloudy,175,132
+2024-10-28,101,Coffee,Beverages,22.94,0,1,Rainy,144,119
+2024-10-29,101,Noodles,Snacks,112.81,0,0,Cloudy,59,28
+2024-10-30,103,Bread,Bakery,124.83,1,0,Rainy,102,78
+2024-10-31,103,Tomato,Vegetables,93.95,0,0,Sunny,46,25
+2024-11-01,102,Noodles,Snacks,172.41,1,0,Cloudy,136,123
+2024-11-02,103,Milk,Dairy,21.79,0,0,Sunny,51,28
+2024-11-03,101,Coffee,Beverages,31.57,1,0,Rainy,94,61
+2024-11-04,101,Rice,Grains,132.66,0,1,Rainy,105,84
+2024-11-05,104,Potato,Vegetables,34.12,0,0,Sunny,172,140
+2024-11-06,105,Cooking Oil,Grocery,141.24,1,0,Rainy,105,82
+2024-11-07,103,Tea Powder,Beverages,24.58,0,0,Cloudy,197,179
+2024-11-08,102,Onion,Vegetables,134.06,0,0,Sunny,121,86
+2024-11-09,105,Onion,Vegetables,114.47,1,0,Sunny,93,64
+2024-11-10,102,Eggs,Poultry,127.33,0,0,Sunny,215,194
+2024-11-11,103,Noodles,Snacks,93.04,0,0,Cloudy,107,72
+2024-11-12,103,Biscuits,Snacks,192.71,1,0,Sunny,241,210
+2024-11-13,101,Tomato,Vegetables,13.17,0,0,Cloudy,203,166
+2024-11-14,102,Cooking Oil,Grocery,22.91,0,1,Cloudy,205,161
+2024-11-15,104,Onion,Vegetables,114.23,0,0,Rainy,199,182
+2024-11-16,101,Tea Powder,Beverages,148.73,0,0,Sunny,99,84
+2024-11-17,105,Tomato,Vegetables,67.54,1,0,Rainy,217,185
+2024-11-18,104,Noodles,Snacks,40.68,0,0,Sunny,156,107
+2024-11-19,103,Milk,Dairy,77.42,1,0,Rainy,216,176
+2024-11-20,104,Bread,Bakery,149.65,0,0,Cloudy,157,120
+2024-11-21,103,Rice,Grains,141.86,0,0,Sunny,72,57
+2024-11-22,103,Coffee,Beverages,70.55,0,0,Sunny,199,171
+2024-11-23,101,Wheat Flour,Grains,145.74,0,0,Cloudy,215,172
+2024-11-24,103,Potato,Vegetables,70.05,0,0,Sunny,102,92
+2024-11-25,102,Sugar,Grocery,44.35,0,0,Cloudy,87,53
+2024-11-26,103,Coffee,Beverages,122.87,0,0,Sunny,98,58
+2024-11-27,101,Sugar,Grocery,156.81,1,0,Sunny,67,54
+2024-11-28,103,Noodles,Snacks,174.06,0,0,Sunny,154,140
+2024-11-29,105,Tomato,Vegetables,135.89,1,0,Sunny,62,43
+2024-11-30,101,Coffee,Beverages,64.57,1,0,Rainy,176,156
+2024-12-01,104,Milk,Dairy,181.61,0,0,Sunny,75,56
+2024-12-02,105,Tea Powder,Beverages,154.03,1,0,Cloudy,228,190
+2024-12-03,102,Biscuits,Snacks,81.05,1,0,Cloudy,85,59
+2024-12-04,103,Coffee,Beverages,137.62,1,0,Rainy,165,138
+2024-12-05,104,Cooking Oil,Grocery,132.59,1,0,Cloudy,190,165
+2024-12-06,101,Onion,Vegetables,166.79,1,0,Cloudy,186,141
+2024-12-07,103,Tomato,Vegetables,14.86,1,1,Rainy,153,126
+2024-12-08,105,Tea Powder,Beverages,123.99,0,0,Sunny,62,26
+2024-12-09,105,Sugar,Grocery,155.28,0,0,Cloudy,179,145
+2024-12-10,102,Tomato,Vegetables,105.11,0,0,Cloudy,59,47
+2024-12-11,103,Cooking Oil,Grocery,173.67,0,1,Sunny,135,106
+2024-12-12,104,Eggs,Poultry,173.12,0,0,Cloudy,66,54
+2024-12-13,104,Eggs,Poultry,68.36,1,1,Rainy,161,141
+2024-12-14,103,Sugar,Grocery,114.29,0,0,Sunny,172,146
+2024-12-15,103,Milk,Dairy,160.68,1,1,Cloudy,193,170
+2024-12-16,102,Noodles,Snacks,144.07,1,0,Cloudy,112,89
+2024-12-17,103,Wheat Flour,Grains,18.97,1,0,Cloudy,108,86
+2024-12-18,104,Potato,Vegetables,35.13,1,0,Rainy,62,52
+2024-12-19,102,Wheat Flour,Grains,80.14,0,0,Rainy,212,178
+2024-12-20,101,Eggs,Poultry,21.99,0,0,Sunny,114,75
+2024-12-21,102,Coffee,Beverages,98.92,0,0,Sunny,167,141
+2024-12-22,101,Sugar,Grocery,18.75,1,0,Rainy,122,108
+2024-12-23,105,Curd,Dairy,10.31,0,0,Sunny,200,189
+2024-12-24,105,Potato,Vegetables,115.23,0,0,Rainy,227,185
+2024-12-25,102,Wheat Flour,Grains,147.33,0,0,Sunny,87,46
+2024-12-26,102,Rice,Grains,146.56,0,0,Rainy,139,106
+2024-12-27,105,Onion,Vegetables,128.69,0,0,Sunny,238,190
+2024-12-28,102,Coffee,Beverages,106.69,1,0,Cloudy,150,137
+2024-12-29,102,Milk,Dairy,163.53,0,0,Rainy,125,87
+2024-12-30,103,Bread,Bakery,111.59,1,0,Rainy,233,218
+2024-01-01,101,Curd,Dairy,167.23,0,0,Sunny,59,43
+2024-01-02,105,Milk,Dairy,91.35,0,0,Rainy,61,41
+2024-01-03,102,Curd,Dairy,163.49,1,0,Sunny,187,161
+2024-01-04,103,Eggs,Poultry,70.88,0,0,Rainy,103,75
+2024-01-05,105,Potato,Vegetables,23.4,1,0,Sunny,214,204
+2024-01-06,105,Milk,Dairy,100.54,1,0,Cloudy,142,93
+2024-01-07,101,Sugar,Grocery,107.24,1,1,Cloudy,207,175
+2024-01-08,105,Tomato,Vegetables,47.85,0,0,Rainy,122,97
+2024-01-09,105,Tomato,Vegetables,122.52,1,0,Sunny,194,179
+2024-01-10,102,Eggs,Poultry,150.5,0,0,Sunny,180,165
+2024-01-11,104,Coffee,Beverages,45.33,1,0,Cloudy,101,66
+2024-01-12,105,Rice,Grains,18.19,0,0,Sunny,91,80
+2024-01-13,105,Tomato,Vegetables,167.54,0,0,Rainy,217,173
+2024-01-14,103,Noodles,Snacks,129.43,0,0,Sunny,118,77
+2024-01-15,104,Noodles,Snacks,163.57,0,0,Rainy,83,35
+2024-01-16,104,Sugar,Grocery,38.22,0,0,Rainy,135,116
+2024-01-17,103,Milk,Dairy,55.12,0,0,Sunny,73,47
+2024-01-18,105,Biscuits,Snacks,99.55,0,0,Rainy,78,44
+2024-01-19,102,Tomato,Vegetables,88.35,0,0,Cloudy,90,44
+2024-01-20,101,Cooking Oil,Grocery,26.54,0,0,Rainy,197,164
+2024-01-21,104,Bread,Bakery,171.3,0,0,Sunny,126,100
+2024-01-22,105,Bread,Bakery,118.38,0,0,Sunny,203,165
+2024-01-23,105,Onion,Vegetables,25.38,1,0,Sunny,147,121
+2024-01-24,104,Potato,Vegetables,179.14,0,0,Cloudy,157,139
+2024-01-25,102,Coffee,Beverages,58.84,0,0,Cloudy,234,199
+2024-01-26,103,Potato,Vegetables,141.37,0,0,Sunny,89,61
+2024-01-27,103,Rice,Grains,66.85,0,0,Cloudy,103,68
+2024-01-28,104,Milk,Dairy,197.3,1,0,Rainy,216,183
+2024-01-29,102,Coffee,Beverages,151.52,0,0,Rainy,224,176
+2024-01-30,103,Tea Powder,Beverages,127.65,0,0,Rainy,208,173
+2024-01-31,103,Biscuits,Snacks,65.46,1,0,Cloudy,232,219
+2024-02-01,104,Coffee,Beverages,85.2,0,0,Sunny,105,63
+2024-02-02,104,Coffee,Beverages,127.48,0,0,Sunny,112,67
+2024-02-03,101,Onion,Vegetables,17.46,1,0,Cloudy,98,87
+2024-02-04,104,Curd,Dairy,172.82,1,0,Rainy,142,117
+2024-02-05,102,Milk,Dairy,74.91,0,0,Rainy,70,31
+2024-02-06,104,Bread,Bakery,84.79,0,0,Rainy,220,174
+2024-02-07,105,Tomato,Vegetables,171.03,0,0,Rainy,88,42
+2024-02-08,105,Potato,Vegetables,130.71,0,0,Sunny,160,140
+2024-02-09,102,Eggs,Poultry,173.01,0,0,Rainy,206,159
+2024-02-10,101,Tea Powder,Beverages,27.62,0,0,Sunny,144,134
+2024-02-11,101,Tea Powder,Beverages,20.89,0,0,Sunny,178,151
+2024-02-12,105,Bread,Bakery,33.58,0,0,Rainy,90,70
+2024-02-13,103,Noodles,Snacks,14.71,0,0,Rainy,198,153
+2024-02-14,104,Sugar,Grocery,164.5,0,0,Rainy,63,33
+2024-02-15,101,Eggs,Poultry,116.05,0,1,Cloudy,198,163
+2024-02-16,102,Eggs,Poultry,168.92,1,0,Rainy,199,173
+2024-02-17,105,Milk,Dairy,150.73,0,0,Sunny,124,76
+2024-02-18,103,Onion,Vegetables,100.32,1,0,Rainy,154,113
+2024-02-19,105,Sugar,Grocery,119.59,0,0,Rainy,66,50
+2024-02-20,102,Onion,Vegetables,189.32,0,0,Sunny,147,103
+2024-02-21,104,Milk,Dairy,119.75,0,0,Sunny,91,72
+2024-02-22,105,Tomato,Vegetables,155.65,1,1,Sunny,128,94
+2024-02-23,103,Curd,Dairy,171.15,0,0,Rainy,98,73
+2024-02-24,101,Rice,Grains,28.17,0,0,Rainy,145,131
+2024-02-25,103,Sugar,Grocery,113.82,0,0,Rainy,106,95
+2024-02-26,105,Cooking Oil,Grocery,151.25,0,0,Rainy,189,154
+2024-02-27,105,Sugar,Grocery,119.38,0,0,Sunny,174,160
+2024-02-28,102,Cooking Oil,Grocery,180.86,0,0,Rainy,162,146
+2024-02-29,101,Onion,Vegetables,86.45,0,0,Sunny,171,151
+2024-03-01,105,Tea Powder,Beverages,127.16,0,0,Sunny,209,187
+2024-03-02,105,Tomato,Vegetables,190.9,0,1,Cloudy,174,140
+2024-03-03,104,Tea Powder,Beverages,94.71,1,0,Sunny,145,108
+2024-03-04,102,Onion,Vegetables,32.94,1,0,Cloudy,171,148
+2024-03-05,105,Cooking Oil,Grocery,188.25,0,0,Sunny,89,70
+2024-03-06,103,Cooking Oil,Grocery,161.62,1,0,Cloudy,70,49
+2024-03-07,104,Eggs,Poultry,196.76,0,0,Sunny,162,117
+2024-03-08,101,Bread,Bakery,92.56,1,0,Cloudy,167,144
+2024-03-09,104,Curd,Dairy,102.95,0,0,Rainy,149,135
+2024-03-10,103,Wheat Flour,Grains,100.12,0,0,Cloudy,151,107
+2024-03-11,104,Biscuits,Snacks,178.03,0,0,Rainy,224,206
+2024-03-12,103,Curd,Dairy,105.88,0,0,Cloudy,105,62
+2024-03-13,105,Tomato,Vegetables,182.89,1,0,Cloudy,218,182
+2024-03-14,101,Curd,Dairy,188.39,0,0,Cloudy,126,105
+2024-03-15,105,Tomato,Vegetables,15.78,1,0,Rainy,147,123
+2024-03-16,105,Tomato,Vegetables,194.65,0,0,Rainy,124,96
+2024-03-17,105,Biscuits,Snacks,126.86,0,0,Cloudy,79,63
+2024-03-18,102,Potato,Vegetables,41.58,0,1,Sunny,98,76
+2024-03-19,105,Tomato,Vegetables,179.32,0,0,Cloudy,165,155
+2024-03-20,101,Tea Powder,Beverages,192.67,0,0,Sunny,178,164
+2024-03-21,103,Sugar,Grocery,35.54,0,0,Rainy,110,82
+2024-03-22,105,Curd,Dairy,116.77,0,0,Rainy,107,62
+2024-03-23,102,Sugar,Grocery,57.67,0,1,Cloudy,92,55
+2024-03-24,101,Noodles,Snacks,20.87,1,0,Rainy,219,205
+2024-03-25,101,Onion,Vegetables,99.73,0,1,Cloudy,195,165
+2024-03-26,105,Milk,Dairy,25.69,0,0,Rainy,103,74
+2024-03-27,103,Curd,Dairy,31.92,1,0,Cloudy,178,156
+2024-03-28,102,Rice,Grains,182.82,0,0,Cloudy,90,61
+2024-03-29,101,Potato,Vegetables,12.7,0,0,Cloudy,136,88
+2024-03-30,104,Wheat Flour,Grains,64.63,0,0,Sunny,186,172
+2024-03-31,105,Biscuits,Snacks,104.68,0,0,Cloudy,193,165
+2024-04-01,101,Tea Powder,Beverages,35.33,1,0,Cloudy,192,168
+2024-04-02,103,Tea Powder,Beverages,55.53,0,0,Cloudy,149,128
+2024-04-03,103,Curd,Dairy,55.28,0,0,Cloudy,119,78
+2024-04-04,104,Biscuits,Snacks,44.59,0,0,Cloudy,85,37
+2024-04-05,102,Rice,Grains,118.15,1,0,Rainy,155,110
+2024-04-06,103,Wheat Flour,Grains,34.97,0,0,Sunny,81,54
+2024-04-07,104,Bread,Bakery,107.65,0,0,Sunny,209,169
+2024-04-08,101,Tomato,Vegetables,32.71,0,0,Cloudy,36,20
+2024-04-09,104,Potato,Vegetables,19.1,1,0,Rainy,227,179
+2024-04-10,104,Wheat Flour,Grains,158.08,0,0,Sunny,130,90
+2024-04-11,102,Milk,Dairy,125.39,0,0,Rainy,107,64
+2024-04-12,103,Tea Powder,Beverages,140.57,1,0,Cloudy,144,125
+2024-04-13,105,Milk,Dairy,23.81,0,0,Cloudy,150,139
+2024-04-14,105,Curd,Dairy,27.02,1,0,Cloudy,212,176
+2024-04-15,103,Coffee,Beverages,79.67,0,1,Cloudy,50,37
+2024-04-16,105,Potato,Vegetables,67.62,1,0,Sunny,130,107
+2024-04-17,101,Coffee,Beverages,78.34,0,0,Cloudy,43,21
+2024-04-18,103,Curd,Dairy,52.91,0,0,Rainy,130,86
+2024-04-19,105,Tea Powder,Beverages,94.8,1,0,Cloudy,101,80
+2024-04-20,103,Coffee,Beverages,183.87,0,0,Sunny,36,22
+2024-04-21,104,Sugar,Grocery,120.07,1,0,Rainy,213,201
+2024-04-22,101,Onion,Vegetables,15.15,0,0,Rainy,208,179
+2024-04-23,101,Potato,Vegetables,20.02,0,0,Cloudy,84,64
+2024-04-24,104,Eggs,Poultry,144.45,0,0,Rainy,132,108
+2024-04-25,102,Tea Powder,Beverages,17.36,0,0,Sunny,200,152
+2024-04-26,102,Wheat Flour,Grains,131.4,0,0,Cloudy,125,98
+2024-04-27,105,Tomato,Vegetables,41.04,0,0,Rainy,213,188
+2024-04-28,103,Cooking Oil,Grocery,183.03,0,0,Sunny,149,113
+2024-04-29,105,Sugar,Grocery,58.92,0,0,Rainy,96,72
+2024-04-30,105,Sugar,Grocery,106.33,0,1,Rainy,261,213
+2024-05-01,101,Curd,Dairy,98.16,1,0,Cloudy,161,141
+2024-05-02,103,Cooking Oil,Grocery,52.37,0,0,Rainy,203,183
+2024-05-03,104,Noodles,Snacks,132.8,0,0,Cloudy,132,122
+2024-05-04,102,Potato,Vegetables,152.84,0,0,Rainy,164,145
+2024-05-05,102,Bread,Bakery,173.08,0,0,Cloudy,154,133
+2024-05-06,103,Curd,Dairy,109.81,0,1,Sunny,202,167
+2024-05-07,105,Coffee,Beverages,152.41,0,0,Rainy,59,34
+2024-05-08,103,Rice,Grains,12.26,0,0,Sunny,179,168
+2024-05-09,101,Eggs,Poultry,150.0,0,0,Rainy,175,158
+2024-05-10,105,Onion,Vegetables,94.77,0,0,Cloudy,56,39
+2024-05-11,102,Sugar,Grocery,125.09,0,0,Sunny,195,157
+2024-05-12,101,Eggs,Poultry,45.45,0,0,Rainy,137,112
+2024-05-13,101,Eggs,Poultry,19.31,0,0,Sunny,128,92
+2024-05-14,105,Onion,Vegetables,193.65,0,0,Cloudy,168,152
+2024-05-15,101,Sugar,Grocery,76.97,0,0,Sunny,172,136
+2024-05-16,103,Rice,Grains,24.71,0,0,Sunny,40,25
+2024-05-17,105,Bread,Bakery,158.48,1,0,Rainy,235,187
+2024-05-18,105,Onion,Vegetables,64.37,0,0,Sunny,174,135
+2024-05-19,104,Potato,Vegetables,41.64,1,0,Rainy,119,84
+2024-05-20,101,Coffee,Beverages,50.23,0,0,Cloudy,187,163
+2024-05-21,105,Potato,Vegetables,76.65,1,0,Cloudy,199,180
+2024-05-22,103,Cooking Oil,Grocery,65.53,0,0,Cloudy,70,58
+2024-05-23,102,Tea Powder,Beverages,60.48,1,0,Cloudy,182,166
+2024-05-24,101,Curd,Dairy,113.68,0,0,Sunny,119,75
+2024-05-25,103,Biscuits,Snacks,27.67,0,0,Rainy,108,94
+2024-05-26,104,Milk,Dairy,34.76,0,0,Sunny,196,183
+2024-05-27,102,Curd,Dairy,55.0,0,0,Rainy,85,40
+2024-05-28,101,Tea Powder,Beverages,129.46,0,0,Sunny,139,99
+2024-05-29,103,Milk,Dairy,168.15,1,0,Rainy,180,136
+2024-05-30,101,Sugar,Grocery,140.47,0,0,Cloudy,188,142
+2024-05-31,104,Wheat Flour,Grains,82.74,0,0,Cloudy,132,118
+2024-06-01,105,Rice,Grains,28.69,0,1,Sunny,158,140
+2024-06-02,105,Rice,Grains,58.04,0,0,Sunny,167,144
+2024-06-03,104,Potato,Vegetables,58.86,1,0,Sunny,169,121
+2024-06-04,105,Cooking Oil,Grocery,133.93,0,0,Rainy,152,125
+2024-06-05,105,Sugar,Grocery,61.23,1,1,Rainy,196,173
+2024-06-06,105,Rice,Grains,193.44,1,0,Sunny,216,198
+2024-06-07,103,Sugar,Grocery,41.11,0,0,Sunny,67,49
+2024-06-08,105,Sugar,Grocery,85.89,0,0,Cloudy,107,63
+2024-06-09,104,Tomato,Vegetables,20.33,0,0,Cloudy,77,66
+2024-06-10,103,Wheat Flour,Grains,68.12,0,0,Rainy,180,146
+2024-06-11,103,Wheat Flour,Grains,131.09,0,0,Cloudy,172,160
+2024-06-12,101,Sugar,Grocery,130.64,1,0,Rainy,102,81
+2024-06-13,105,Rice,Grains,145.84,0,1,Rainy,183,134
+2024-06-14,103,Curd,Dairy,13.17,1,0,Rainy,203,164
+2024-06-15,103,Onion,Vegetables,177.58,1,0,Sunny,64,44
+2024-06-16,103,Noodles,Snacks,13.63,0,1,Rainy,165,127
+2024-06-17,102,Tomato,Vegetables,151.82,0,0,Sunny,136,115
+2024-06-18,105,Onion,Vegetables,54.98,0,0,Rainy,65,41
+2024-06-19,102,Coffee,Beverages,15.54,0,0,Rainy,175,136
+2024-06-20,101,Sugar,Grocery,78.16,1,0,Sunny,216,205
+2024-06-21,103,Rice,Grains,175.1,1,0,Rainy,225,208
+2024-06-22,102,Tea Powder,Beverages,46.54,0,0,Rainy,207,186
+2024-06-23,101,Milk,Dairy,131.05,1,0,Rainy,210,180
+2024-06-24,101,Potato,Vegetables,44.51,0,0,Rainy,75,32
+2024-06-25,103,Milk,Dairy,187.19,0,0,Rainy,117,89
+2024-06-26,103,Milk,Dairy,91.67,0,1,Cloudy,194,155
+2024-06-27,104,Curd,Dairy,157.6,0,0,Rainy,107,96
+2024-06-28,102,Bread,Bakery,57.17,1,0,Cloudy,251,213
+2024-06-29,103,Milk,Dairy,130.7,0,0,Sunny,134,93
+2024-06-30,102,Milk,Dairy,74.32,0,0,Cloudy,60,48
+2024-07-01,102,Sugar,Grocery,160.12,0,0,Cloudy,183,165
+2024-07-02,103,Eggs,Poultry,156.25,1,0,Rainy,128,83
+2024-07-03,104,Tea Powder,Beverages,180.53,1,0,Cloudy,116,85
+2024-07-04,103,Tomato,Vegetables,171.53,0,1,Cloudy,235,193
+2024-07-05,103,Tomato,Vegetables,132.58,0,1,Cloudy,132,121
+2024-07-06,102,Onion,Vegetables,117.7,1,0,Sunny,202,172
+2024-07-07,102,Coffee,Beverages,145.6,1,0,Sunny,201,160
+2024-07-08,105,Sugar,Grocery,102.21,0,0,Cloudy,60,32
+2024-07-09,105,Tea Powder,Beverages,125.48,0,0,Rainy,89,41
+2024-07-10,105,Coffee,Beverages,15.96,0,0,Cloudy,165,123
+2024-07-11,105,Onion,Vegetables,108.97,0,0,Sunny,92,58
+2024-07-12,102,Biscuits,Snacks,184.33,1,0,Sunny,189,167
+2024-07-13,105,Tea Powder,Beverages,77.65,1,0,Cloudy,227,208
+2024-07-14,104,Onion,Vegetables,162.43,0,0,Sunny,99,74
+2024-07-15,101,Milk,Dairy,40.56,1,0,Rainy,106,72
+2024-07-16,105,Bread,Bakery,187.87,0,1,Rainy,93,54
+2024-07-17,101,Milk,Dairy,161.4,0,0,Rainy,55,37
+2024-07-18,103,Rice,Grains,187.56,1,1,Rainy,220,174
+2024-07-19,103,Wheat Flour,Grains,73.47,0,0,Sunny,135,110
+2024-07-20,103,Sugar,Grocery,42.4,0,0,Cloudy,84,35
+2024-07-21,101,Biscuits,Snacks,77.75,0,1,Sunny,201,168
+2024-07-22,103,Cooking Oil,Grocery,154.31,0,0,Sunny,164,122
+2024-07-23,105,Tomato,Vegetables,117.11,0,0,Cloudy,68,45
+2024-07-24,105,Sugar,Grocery,176.14,0,0,Cloudy,166,125
+2024-07-25,103,Rice,Grains,108.65,0,0,Sunny,85,44
+2024-07-26,104,Curd,Dairy,113.52,0,0,Cloudy,156,125
+2024-07-27,101,Milk,Dairy,48.4,0,0,Cloudy,158,119
+2024-07-28,105,Tomato,Vegetables,31.88,0,0,Sunny,168,133
+2024-07-29,103,Tea Powder,Beverages,13.43,0,0,Rainy,129,109
+2024-07-30,102,Tea Powder,Beverages,78.72,0,0,Sunny,92,69
+2024-07-31,105,Eggs,Poultry,86.69,1,0,Cloudy,229,206
+2024-08-01,103,Onion,Vegetables,45.6,0,0,Cloudy,98,67
+2024-08-02,105,Bread,Bakery,39.41,0,0,Sunny,60,23
+2024-08-03,102,Biscuits,Snacks,95.51,0,0,Sunny,207,165
+2024-08-04,103,Onion,Vegetables,128.91,0,0,Rainy,204,159
+2024-08-05,104,Tea Powder,Beverages,47.56,0,0,Sunny,200,161
+2024-08-06,102,Rice,Grains,12.98,0,0,Cloudy,153,107
+2024-08-07,101,Onion,Vegetables,132.13,1,1,Cloudy,93,72
+2024-08-08,102,Potato,Vegetables,191.46,0,0,Sunny,189,158
+2024-08-09,102,Sugar,Grocery,27.18,1,0,Rainy,80,63
+2024-08-10,101,Sugar,Grocery,178.86,0,0,Sunny,111,68
+2024-08-11,102,Biscuits,Snacks,108.84,0,0,Sunny,75,26
+2024-08-12,102,Tea Powder,Beverages,163.78,0,0,Sunny,178,151
+2024-08-13,104,Tea Powder,Beverages,84.15,0,1,Cloudy,174,145
+2024-08-14,105,Milk,Dairy,132.4,0,0,Cloudy,172,129
+2024-08-15,105,Sugar,Grocery,148.55,0,0,Sunny,67,44
+2024-08-16,102,Tea Powder,Beverages,115.8,1,0,Cloudy,135,107
+2024-08-17,103,Noodles,Snacks,184.34,0,1,Rainy,105,74
+2024-08-18,103,Milk,Dairy,46.21,0,1,Rainy,240,202
+2024-08-19,102,Cooking Oil,Grocery,76.5,1,0,Sunny,182,140
+2024-08-20,101,Noodles,Snacks,171.4,0,0,Cloudy,101,52
+2024-08-21,103,Bread,Bakery,29.47,0,0,Sunny,102,73
+2024-08-22,103,Wheat Flour,Grains,177.44,0,0,Rainy,212,195
+2024-08-23,105,Tomato,Vegetables,102.2,1,0,Rainy,180,131
+2024-08-24,104,Wheat Flour,Grains,109.93,1,0,Cloudy,182,157
+2024-08-25,102,Coffee,Beverages,62.73,1,0,Sunny,138,124
+2024-08-26,102,Sugar,Grocery,140.15,1,0,Sunny,164,152
+2024-08-27,104,Cooking Oil,Grocery,98.67,0,0,Cloudy,93,58
+2024-08-28,104,Biscuits,Snacks,151.5,0,0,Sunny,76,54
+2024-08-29,105,Curd,Dairy,133.68,1,0,Cloudy,156,114
+2024-08-30,102,Sugar,Grocery,144.85,0,0,Cloudy,116,81
+2024-08-31,104,Onion,Vegetables,191.45,1,0,Cloudy,161,128
+2024-09-01,101,Tea Powder,Beverages,55.65,0,0,Cloudy,60,39
+2024-09-02,101,Bread,Bakery,74.29,1,1,Cloudy,161,131
+2024-09-03,105,Coffee,Beverages,167.25,1,0,Sunny,229,195
+2024-09-04,105,Milk,Dairy,56.86,0,0,Cloudy,232,186
+2024-09-05,101,Tomato,Vegetables,117.34,0,0,Cloudy,121,100
+2024-09-06,105,Biscuits,Snacks,104.66,0,0,Rainy,180,142
+2024-09-07,105,Wheat Flour,Grains,175.94,0,0,Rainy,157,112
+2024-09-08,101,Sugar,Grocery,49.57,0,0,Cloudy,207,186
+2024-09-09,104,Potato,Vegetables,149.7,1,0,Cloudy,245,202
+2024-09-10,102,Eggs,Poultry,121.48,0,0,Sunny,145,105
+2024-09-11,103,Cooking Oil,Grocery,57.91,0,0,Rainy,181,167
+2024-09-12,103,Tomato,Vegetables,31.8,0,0,Rainy,62,39
+2024-09-13,103,Tomato,Vegetables,37.36,1,0,Sunny,136,93
+2024-09-14,101,Wheat Flour,Grains,199.4,0,0,Rainy,197,150
+2024-09-15,103,Curd,Dairy,75.98,0,0,Sunny,201,157
+2024-09-16,103,Curd,Dairy,143.44,1,0,Rainy,261,216
+2024-09-17,101,Noodles,Snacks,135.01,1,0,Cloudy,257,214
+2024-09-18,103,Curd,Dairy,108.26,0,0,Sunny,113,86
+2024-09-19,104,Bread,Bakery,128.29,0,0,Rainy,243,195
+2024-09-20,101,Rice,Grains,62.62,0,0,Cloudy,113,68
+2024-09-21,102,Bread,Bakery,34.82,0,0,Cloudy,151,112
+2024-09-22,104,Tomato,Vegetables,25.21,0,0,Cloudy,192,160
+2024-09-23,103,Milk,Dairy,139.8,0,0,Rainy,216,178
+2024-09-24,102,Biscuits,Snacks,170.61,1,1,Cloudy,170,157
+2024-09-25,101,Cooking Oil,Grocery,99.62,1,0,Sunny,216,188
+2024-09-26,103,Tomato,Vegetables,79.42,1,0,Rainy,135,100
+2024-09-27,102,Tomato,Vegetables,185.8,1,0,Cloudy,71,58
+2024-09-28,101,Sugar,Grocery,194.41,0,0,Rainy,214,172
+2024-09-29,101,Noodles,Snacks,137.68,0,0,Cloudy,142,96
+2024-09-30,103,Curd,Dairy,65.97,0,0,Cloudy,202,164
+2024-10-01,102,Curd,Dairy,191.48,0,0,Sunny,119,105
+2024-10-02,101,Curd,Dairy,77.68,0,0,Sunny,221,173
+2024-10-03,104,Curd,Dairy,95.95,0,0,Rainy,213,176
+2024-10-04,104,Onion,Vegetables,118.1,1,1,Cloudy,240,204
+2024-10-05,103,Coffee,Beverages,19.34,0,0,Rainy,173,134
+2024-10-06,103,Milk,Dairy,61.74,0,0,Sunny,213,164
+2024-10-07,101,Rice,Grains,114.63,1,0,Sunny,128,113
+2024-10-08,101,Curd,Dairy,187.95,0,0,Rainy,71,56
+2024-10-09,102,Rice,Grains,29.35,1,0,Sunny,123,90
+2024-10-10,104,Eggs,Poultry,87.21,0,0,Rainy,205,185
+2024-10-11,101,Tea Powder,Beverages,115.62,0,0,Cloudy,187,160
+2024-10-12,105,Potato,Vegetables,131.48,0,1,Cloudy,55,44
+2024-10-13,103,Eggs,Poultry,53.08,0,0,Cloudy,71,34
+2024-10-14,102,Sugar,Grocery,46.02,1,0,Cloudy,154,121
+2024-10-15,102,Wheat Flour,Grains,55.48,0,0,Rainy,172,152
+2024-10-16,105,Rice,Grains,118.73,0,0,Sunny,120,107
+2024-10-17,101,Noodles,Snacks,187.2,0,0,Rainy,76,53
+2024-10-18,105,Curd,Dairy,56.81,0,0,Sunny,206,171
+2024-10-19,103,Wheat Flour,Grains,110.24,0,0,Cloudy,100,62
+2024-10-20,103,Bread,Bakery,110.62,0,0,Sunny,169,150
+2024-10-21,102,Cooking Oil,Grocery,162.58,0,0,Rainy,144,134
+2024-10-22,104,Onion,Vegetables,125.91,0,0,Cloudy,128,110
+2024-10-23,103,Eggs,Poultry,97.28,1,1,Sunny,203,154
+2024-10-24,103,Coffee,Beverages,28.72,0,0,Rainy,204,186
+2024-10-25,101,Eggs,Poultry,26.97,0,0,Sunny,180,134
+2024-10-26,105,Tomato,Vegetables,167.24,0,0,Rainy,186,144
+2024-10-27,102,Wheat Flour,Grains,163.38,0,0,Sunny,184,171
+2024-10-28,102,Bread,Bakery,117.0,1,0,Cloudy,257,215
+2024-10-29,102,Sugar,Grocery,31.52,0,0,Sunny,114,84
+2024-10-30,102,Potato,Vegetables,24.07,1,0,Sunny,221,189
+2024-10-31,102,Tomato,Vegetables,43.1,1,0,Rainy,90,48
+2024-11-01,105,Milk,Dairy,124.35,0,1,Rainy,93,48
+2024-11-02,104,Curd,Dairy,126.04,0,0,Sunny,119,70
+2024-11-03,102,Eggs,Poultry,149.99,0,1,Rainy,83,35
+2024-11-04,101,Bread,Bakery,105.6,0,0,Rainy,95,53
+2024-11-05,101,Wheat Flour,Grains,87.96,0,0,Sunny,177,152
+2024-11-06,101,Noodles,Snacks,64.26,1,0,Cloudy,195,152
+2024-11-07,103,Coffee,Beverages,120.16,0,0,Sunny,123,83
+2024-11-08,102,Rice,Grains,150.5,0,0,Cloudy,89,49
+2024-11-09,104,Rice,Grains,136.64,1,0,Sunny,173,139
+2024-11-10,102,Milk,Dairy,144.86,0,0,Cloudy,144,113
+2024-11-11,105,Eggs,Poultry,54.48,0,0,Sunny,113,91
+2024-11-12,103,Noodles,Snacks,107.19,1,1,Rainy,250,230
+2024-11-13,102,Bread,Bakery,64.88,0,0,Rainy,152,117
+2024-11-14,105,Biscuits,Snacks,182.79,0,0,Sunny,112,89
+2024-11-15,103,Curd,Dairy,53.08,1,1,Sunny,162,124
+2024-11-16,102,Cooking Oil,Grocery,149.74,1,0,Cloudy,126,95
+2024-11-17,105,Potato,Vegetables,191.98,0,0,Cloudy,96,85
+2024-11-18,102,Potato,Vegetables,192.02,0,0,Sunny,89,78
+2024-11-19,101,Eggs,Poultry,46.31,1,0,Sunny,126,113
+2024-11-20,101,Milk,Dairy,172.35,0,1,Sunny,208,197
+2024-11-21,102,Cooking Oil,Grocery,97.51,1,1,Cloudy,271,231
+2024-11-22,105,Sugar,Grocery,31.93,1,0,Sunny,75,58
+2024-11-23,101,Tea Powder,Beverages,129.49,1,0,Rainy,207,184
+2024-11-24,104,Milk,Dairy,81.66,1,0,Cloudy,94,74
+2024-11-25,104,Curd,Dairy,82.08,1,0,Cloudy,123,87
+2024-11-26,101,Bread,Bakery,171.6,1,0,Sunny,64,43
+2024-11-27,104,Potato,Vegetables,142.63,0,0,Sunny,105,77
+2024-11-28,102,Onion,Vegetables,190.05,0,0,Sunny,60,29
+2024-11-29,101,Coffee,Beverages,164.27,1,0,Cloudy,217,184
+2024-11-30,101,Biscuits,Snacks,37.93,1,1,Rainy,124,107
+2024-12-01,105,Curd,Dairy,11.35,1,0,Cloudy,258,216
+2024-12-02,101,Biscuits,Snacks,191.2,0,0,Rainy,98,74
+2024-12-03,101,Tomato,Vegetables,31.35,0,0,Rainy,211,191
+2024-12-04,103,Coffee,Beverages,152.25,1,0,Sunny,136,105
+2024-12-05,105,Curd,Dairy,147.01,0,0,Sunny,108,74
+2024-12-06,101,Onion,Vegetables,39.9,0,1,Cloudy,196,184
+2024-12-07,103,Eggs,Poultry,40.33,1,0,Rainy,97,49
+2024-12-08,103,Noodles,Snacks,54.91,0,0,Sunny,114,76
+2024-12-09,103,Noodles,Snacks,111.38,0,0,Sunny,140,92
+2024-12-10,105,Sugar,Grocery,46.39,0,0,Sunny,211,175
+2024-12-11,103,Milk,Dairy,179.89,0,0,Rainy,178,156
+2024-12-12,104,Onion,Vegetables,86.34,0,0,Sunny,166,147
+2024-12-13,102,Curd,Dairy,121.3,0,0,Rainy,159,113
+2024-12-14,102,Noodles,Snacks,136.09,1,0,Sunny,172,128
+2024-12-15,105,Curd,Dairy,159.15,1,0,Cloudy,216,172
+2024-12-16,102,Milk,Dairy,101.92,0,0,Sunny,43,33
+2024-12-17,105,Sugar,Grocery,183.06,1,0,Rainy,215,191
+2024-12-18,101,Milk,Dairy,83.74,0,1,Cloudy,143,106
+2024-12-19,104,Tomato,Vegetables,128.4,0,0,Sunny,188,147
+2024-12-20,105,Rice,Grains,115.77,1,0,Cloudy,191,163
+2024-12-21,101,Onion,Vegetables,122.12,0,0,Rainy,192,174
+2024-12-22,105,Curd,Dairy,153.64,0,0,Rainy,241,194
+2024-12-23,102,Tomato,Vegetables,179.05,0,0,Cloudy,102,73
+2024-12-24,104,Noodles,Snacks,22.73,0,0,Sunny,223,177
+2024-12-25,104,Tomato,Vegetables,29.97,0,0,Sunny,105,87
+2024-12-26,104,Tomato,Vegetables,141.59,0,1,Sunny,221,186
+2024-12-27,103,Biscuits,Snacks,155.47,0,0,Rainy,135,100
+2024-12-28,103,Onion,Vegetables,137.55,0,0,Rainy,94,76
+2024-12-29,105,Noodles,Snacks,137.12,0,1,Sunny,138,98
+2024-12-30,105,Curd,Dairy,18.82,0,0,Rainy,157,116
+2024-01-01,103,Curd,Dairy,134.57,0,0,Rainy,150,126
+2024-01-02,102,Eggs,Poultry,69.74,0,0,Rainy,129,111
+2024-01-03,105,Cooking Oil,Grocery,128.6,0,0,Rainy,53,32
+2024-01-04,105,Milk,Dairy,81.89,1,0,Rainy,222,195
+2024-01-05,105,Tea Powder,Beverages,85.58,0,1,Sunny,195,157
+2024-01-06,101,Curd,Dairy,53.34,1,0,Sunny,231,216
+2024-01-07,105,Sugar,Grocery,183.76,0,0,Sunny,134,122
+2024-01-08,102,Tomato,Vegetables,59.98,0,0,Rainy,137,102
+2024-01-09,105,Tomato,Vegetables,108.5,0,1,Rainy,193,153
+2024-01-10,101,Tomato,Vegetables,154.46,0,1,Rainy,106,57
+2024-01-11,101,Eggs,Poultry,38.02,0,0,Sunny,126,90
+2024-01-12,102,Noodles,Snacks,189.75,0,0,Sunny,142,105
+2024-01-13,103,Onion,Vegetables,173.11,0,0,Rainy,218,180
+2024-01-14,103,Tomato,Vegetables,18.75,0,0,Sunny,160,137
+2024-01-15,104,Sugar,Grocery,153.2,1,0,Cloudy,186,153
+2024-01-16,102,Cooking Oil,Grocery,166.84,0,0,Cloudy,97,84
+2024-01-17,102,Coffee,Beverages,93.64,1,1,Cloudy,142,116
+2024-01-18,103,Curd,Dairy,196.61,1,1,Sunny,134,124
+2024-01-19,103,Eggs,Poultry,87.67,0,0,Sunny,156,133
+2024-01-20,102,Noodles,Snacks,180.17,0,0,Cloudy,86,67
+2024-01-21,101,Wheat Flour,Grains,135.38,0,0,Sunny,91,57
+2024-01-22,101,Sugar,Grocery,29.87,1,0,Sunny,233,216
+2024-01-23,101,Rice,Grains,190.2,1,0,Rainy,74,64
+2024-01-24,102,Sugar,Grocery,195.87,0,0,Sunny,39,21
+2024-01-25,104,Onion,Vegetables,129.78,0,0,Sunny,179,167
+2024-01-26,102,Cooking Oil,Grocery,66.54,1,0,Rainy,96,54
+2024-01-27,102,Cooking Oil,Grocery,78.89,0,1,Rainy,132,99
+2024-01-28,103,Onion,Vegetables,174.85,0,0,Sunny,77,46
+2024-01-29,101,Sugar,Grocery,135.7,0,0,Cloudy,110,80
+2024-01-30,103,Sugar,Grocery,158.88,1,0,Sunny,180,151
+2024-01-31,103,Curd,Dairy,167.64,0,0,Cloudy,171,124
+2024-02-01,101,Eggs,Poultry,138.35,1,0,Rainy,87,74
+2024-02-02,102,Bread,Bakery,42.0,1,1,Sunny,241,204
+2024-02-03,105,Rice,Grains,134.41,0,0,Rainy,178,156
+2024-02-04,102,Cooking Oil,Grocery,45.92,1,0,Cloudy,122,96
+2024-02-05,101,Tomato,Vegetables,41.09,0,0,Cloudy,122,73
+2024-02-06,101,Eggs,Poultry,197.55,0,0,Cloudy,119,99
+2024-02-07,104,Rice,Grains,76.23,1,0,Rainy,171,146
+2024-02-08,102,Milk,Dairy,34.43,0,0,Sunny,140,100
+2024-02-09,104,Tea Powder,Beverages,118.76,0,0,Cloudy,55,22
+2024-02-10,104,Tomato,Vegetables,23.52,0,0,Sunny,50,20
+2024-02-11,101,Milk,Dairy,102.2,0,0,Sunny,104,63
+2024-02-12,104,Sugar,Grocery,127.09,0,0,Sunny,83,70
+2024-02-13,102,Noodles,Snacks,29.12,0,0,Cloudy,192,148
+2024-02-14,105,Bread,Bakery,92.02,1,0,Cloudy,102,68
+2024-02-15,102,Rice,Grains,16.68,1,0,Sunny,231,200
+2024-02-16,103,Milk,Dairy,170.05,1,0,Sunny,109,65
+2024-02-17,101,Eggs,Poultry,124.76,1,1,Cloudy,143,115
+2024-02-18,104,Biscuits,Snacks,101.1,0,1,Rainy,230,188
+2024-02-19,101,Coffee,Beverages,175.01,1,0,Cloudy,238,200
+2024-02-20,101,Bread,Bakery,17.29,1,0,Rainy,110,91
+2024-02-21,104,Onion,Vegetables,12.43,1,0,Rainy,238,201
+2024-02-22,105,Milk,Dairy,104.3,0,0,Sunny,151,139
+2024-02-23,104,Coffee,Beverages,163.42,0,0,Sunny,206,165
+2024-02-24,104,Onion,Vegetables,124.68,0,0,Sunny,194,151
+2024-02-25,101,Bread,Bakery,33.77,0,0,Rainy,71,23
+2024-02-26,105,Eggs,Poultry,177.91,0,0,Sunny,181,146
+2024-02-27,102,Tomato,Vegetables,102.78,0,0,Sunny,104,92
+2024-02-28,105,Tea Powder,Beverages,80.18,0,0,Rainy,193,150
+2024-02-29,105,Rice,Grains,62.07,1,0,Cloudy,220,186
+2024-03-01,104,Noodles,Snacks,38.24,0,0,Sunny,137,91
+2024-03-02,101,Potato,Vegetables,65.56,1,0,Rainy,135,109
+2024-03-03,103,Tea Powder,Beverages,55.3,1,0,Cloudy,156,121
+2024-03-04,101,Onion,Vegetables,135.77,0,0,Sunny,187,174
+2024-03-05,101,Eggs,Poultry,118.99,1,0,Sunny,91,70
+2024-03-06,102,Cooking Oil,Grocery,184.78,0,0,Rainy,67,38
+2024-03-07,104,Onion,Vegetables,38.14,1,0,Rainy,156,131
+2024-03-08,101,Cooking Oil,Grocery,144.04,0,0,Sunny,72,46
+2024-03-09,101,Tea Powder,Beverages,138.27,0,0,Cloudy,41,20
+2024-03-10,102,Eggs,Poultry,189.36,0,0,Sunny,112,84
+2024-03-11,103,Eggs,Poultry,49.79,0,1,Sunny,156,116
+2024-03-12,101,Rice,Grains,183.74,1,0,Cloudy,197,174
+2024-03-13,103,Cooking Oil,Grocery,66.21,1,0,Rainy,221,183
+2024-03-14,104,Tea Powder,Beverages,151.44,1,0,Sunny,220,208
+2024-03-15,101,Milk,Dairy,75.98,0,0,Sunny,235,197
+2024-03-16,103,Tomato,Vegetables,119.61,0,0,Rainy,173,161
+2024-03-17,102,Tomato,Vegetables,185.19,0,0,Cloudy,121,96
+2024-03-18,104,Potato,Vegetables,93.28,0,0,Sunny,86,68
+2024-03-19,103,Curd,Dairy,122.44,0,0,Rainy,113,96
+2024-03-20,105,Cooking Oil,Grocery,163.51,0,0,Cloudy,76,60
+2024-03-21,101,Tomato,Vegetables,128.08,1,0,Sunny,211,186
+2024-03-22,105,Bread,Bakery,141.63,1,0,Sunny,103,86
+2024-03-23,105,Cooking Oil,Grocery,197.4,0,1,Sunny,61,39
+2024-03-24,103,Rice,Grains,20.15,1,0,Cloudy,171,132
+2024-03-25,105,Tomato,Vegetables,61.73,0,0,Sunny,130,93
+2024-03-26,101,Potato,Vegetables,36.89,1,0,Sunny,189,154
+2024-03-27,103,Curd,Dairy,60.28,1,0,Rainy,149,126
+2024-03-28,103,Onion,Vegetables,19.34,0,0,Rainy,154,114
+2024-03-29,102,Potato,Vegetables,16.35,0,0,Rainy,171,131
+2024-03-30,105,Bread,Bakery,37.47,0,0,Sunny,226,198
+2024-03-31,103,Rice,Grains,11.02,1,1,Rainy,250,233
+2024-04-01,105,Eggs,Poultry,36.81,0,0,Cloudy,137,109
+2024-04-02,103,Tea Powder,Beverages,120.17,0,0,Rainy,62,51
+2024-04-03,104,Potato,Vegetables,18.82,0,1,Sunny,216,171
+2024-04-04,101,Potato,Vegetables,178.97,0,0,Rainy,52,37
+2024-04-05,103,Wheat Flour,Grains,47.32,0,0,Cloudy,92,76
+2024-04-06,105,Rice,Grains,110.29,1,0,Sunny,71,61
+2024-04-07,105,Coffee,Beverages,71.64,0,0,Cloudy,134,90
+2024-04-08,104,Coffee,Beverages,108.46,0,0,Sunny,128,79
+2024-04-09,105,Tomato,Vegetables,102.95,0,1,Sunny,63,35
+2024-04-10,103,Coffee,Beverages,51.67,0,0,Sunny,62,47
+2024-04-11,105,Eggs,Poultry,41.26,0,0,Cloudy,210,188
+2024-04-12,102,Noodles,Snacks,31.91,0,0,Rainy,109,73
+2024-04-13,101,Milk,Dairy,55.45,0,0,Rainy,115,75
+2024-04-14,103,Bread,Bakery,121.46,0,0,Cloudy,63,37
+2024-04-15,104,Wheat Flour,Grains,88.25,1,0,Rainy,94,74
+2024-04-16,104,Coffee,Beverages,93.0,0,0,Rainy,195,185
+2024-04-17,101,Milk,Dairy,125.08,0,0,Rainy,125,81
+2024-04-18,103,Sugar,Grocery,148.7,0,0,Sunny,190,163
+2024-04-19,104,Tomato,Vegetables,183.43,0,0,Cloudy,87,59
+2024-04-20,103,Cooking Oil,Grocery,35.7,0,0,Sunny,166,126
+2024-04-21,102,Sugar,Grocery,11.75,0,0,Rainy,178,165
+2024-04-22,101,Noodles,Snacks,66.57,0,0,Cloudy,71,59
+2024-04-23,104,Rice,Grains,111.75,0,0,Rainy,200,153
+2024-04-24,105,Sugar,Grocery,96.87,0,0,Cloudy,207,182
+2024-04-25,101,Noodles,Snacks,84.88,0,0,Sunny,218,174
+2024-04-26,101,Curd,Dairy,144.48,0,0,Rainy,192,162
+2024-04-27,105,Curd,Dairy,87.51,0,0,Cloudy,156,146
+2024-04-28,103,Milk,Dairy,68.82,0,0,Cloudy,77,57
+2024-04-29,105,Milk,Dairy,92.12,0,0,Sunny,77,45
+2024-04-30,104,Coffee,Beverages,31.61,0,0,Cloudy,164,138
+2024-05-01,104,Curd,Dairy,130.36,0,0,Sunny,206,161
+2024-05-02,103,Bread,Bakery,71.59,1,0,Sunny,188,166
+2024-05-03,101,Coffee,Beverages,199.66,1,0,Rainy,234,208
+2024-05-04,103,Rice,Grains,181.83,1,1,Rainy,222,211
+2024-05-05,103,Curd,Dairy,42.57,0,0,Rainy,146,121
+2024-05-06,104,Wheat Flour,Grains,177.19,1,0,Rainy,111,63
+2024-05-07,105,Curd,Dairy,180.6,0,0,Rainy,201,173
+2024-05-08,103,Sugar,Grocery,54.46,0,0,Cloudy,157,141
+2024-05-09,105,Coffee,Beverages,76.88,0,0,Sunny,146,110
+2024-05-10,103,Onion,Vegetables,68.85,0,0,Sunny,97,80
+2024-05-11,102,Coffee,Beverages,36.03,0,1,Cloudy,223,212
+2024-05-12,104,Wheat Flour,Grains,129.21,0,0,Rainy,211,172
+2024-05-13,104,Wheat Flour,Grains,140.58,0,1,Sunny,111,82
+2024-05-14,104,Coffee,Beverages,27.55,0,0,Rainy,205,160
+2024-05-15,102,Milk,Dairy,109.2,0,0,Rainy,59,40
+2024-05-16,102,Tomato,Vegetables,169.94,1,0,Cloudy,169,140
+2024-05-17,103,Coffee,Beverages,157.55,1,0,Rainy,72,60
+2024-05-18,101,Wheat Flour,Grains,61.12,1,0,Cloudy,188,153
+2024-05-19,103,Noodles,Snacks,29.43,1,0,Cloudy,143,115
+2024-05-20,103,Potato,Vegetables,144.12,1,0,Sunny,126,109
+2024-05-21,103,Curd,Dairy,132.13,0,0,Rainy,86,40
+2024-05-22,104,Onion,Vegetables,12.82,0,0,Sunny,149,106
+2024-05-23,101,Cooking Oil,Grocery,88.82,1,0,Cloudy,161,137
+2024-05-24,104,Sugar,Grocery,80.25,0,0,Sunny,73,28
+2024-05-25,102,Potato,Vegetables,139.78,0,1,Cloudy,127,114
+2024-05-26,102,Eggs,Poultry,173.91,0,0,Rainy,127,94
+2024-05-27,101,Coffee,Beverages,183.55,0,0,Cloudy,106,71
+2024-05-28,102,Sugar,Grocery,154.97,0,1,Cloudy,194,149
+2024-05-29,103,Wheat Flour,Grains,129.07,0,0,Rainy,87,61
+2024-05-30,101,Biscuits,Snacks,87.57,0,0,Cloudy,158,131
+2024-05-31,105,Tomato,Vegetables,129.49,0,0,Sunny,177,142
+2024-06-01,105,Potato,Vegetables,174.8,0,0,Rainy,230,199
+2024-06-02,102,Bread,Bakery,69.01,0,0,Cloudy,163,144
+2024-06-03,103,Eggs,Poultry,114.72,1,0,Cloudy,136,102
+2024-06-04,104,Cooking Oil,Grocery,111.5,1,0,Cloudy,157,138
+2024-06-05,103,Wheat Flour,Grains,83.14,0,0,Sunny,140,114
+2024-06-06,103,Noodles,Snacks,27.34,0,0,Rainy,132,122
+2024-06-07,104,Curd,Dairy,133.66,0,0,Cloudy,163,153
+2024-06-08,101,Onion,Vegetables,47.63,0,0,Cloudy,140,102
+2024-06-09,105,Bread,Bakery,74.68,1,0,Sunny,180,161
+2024-06-10,102,Noodles,Snacks,175.94,0,0,Rainy,172,147
+2024-06-11,103,Onion,Vegetables,138.69,0,0,Cloudy,96,54
+2024-06-12,101,Wheat Flour,Grains,31.07,0,0,Sunny,116,82
+2024-06-13,105,Wheat Flour,Grains,176.24,1,1,Sunny,92,66
+2024-06-14,102,Curd,Dairy,30.16,0,1,Sunny,138,95
+2024-06-15,102,Tomato,Vegetables,57.35,0,0,Sunny,102,78
+2024-06-16,101,Eggs,Poultry,90.44,0,0,Cloudy,153,112
+2024-06-17,103,Bread,Bakery,143.52,1,0,Rainy,153,120
+2024-06-18,105,Wheat Flour,Grains,88.23,0,0,Sunny,194,150
+2024-06-19,104,Curd,Dairy,160.26,1,0,Rainy,245,203
+2024-06-20,103,Sugar,Grocery,29.64,0,0,Sunny,98,77
+2024-06-21,101,Noodles,Snacks,165.21,0,0,Sunny,113,90
+2024-06-22,103,Cooking Oil,Grocery,23.23,0,0,Rainy,140,114
+2024-06-23,103,Potato,Vegetables,125.67,0,0,Cloudy,173,153
+2024-06-24,105,Coffee,Beverages,93.84,0,0,Cloudy,84,39
+2024-06-25,103,Tea Powder,Beverages,27.73,0,0,Rainy,193,144
+2024-06-26,105,Eggs,Poultry,15.38,1,0,Sunny,71,40
+2024-06-27,102,Eggs,Poultry,198.7,1,0,Cloudy,189,162
+2024-06-28,103,Sugar,Grocery,15.54,0,0,Cloudy,108,74
+2024-06-29,101,Cooking Oil,Grocery,42.66,0,0,Sunny,175,129
+2024-06-30,104,Biscuits,Snacks,50.08,0,0,Sunny,107,59
+2024-07-01,102,Noodles,Snacks,151.43,0,0,Sunny,210,197
+2024-07-02,103,Onion,Vegetables,42.3,0,0,Rainy,103,67
+2024-07-03,104,Tomato,Vegetables,12.36,1,0,Rainy,127,111
+2024-07-04,102,Wheat Flour,Grains,132.86,1,0,Sunny,141,120
+2024-07-05,101,Eggs,Poultry,76.13,1,0,Cloudy,97,63
+2024-07-06,101,Curd,Dairy,11.97,0,0,Rainy,137,111
+2024-07-07,101,Biscuits,Snacks,95.28,0,0,Cloudy,157,118
+2024-07-08,102,Wheat Flour,Grains,42.44,0,0,Cloudy,129,96
+2024-07-09,104,Milk,Dairy,22.67,1,0,Rainy,153,131
+2024-07-10,103,Potato,Vegetables,99.37,1,0,Cloudy,172,154
+2024-07-11,105,Cooking Oil,Grocery,119.76,0,0,Cloudy,224,189
+2024-07-12,102,Biscuits,Snacks,96.35,0,0,Sunny,67,57
+2024-07-13,104,Curd,Dairy,196.32,0,0,Rainy,52,27
+2024-07-14,103,Potato,Vegetables,38.47,0,0,Rainy,201,187
+2024-07-15,105,Coffee,Beverages,68.64,0,0,Cloudy,61,27
+2024-07-16,103,Onion,Vegetables,104.47,0,0,Cloudy,117,81
+2024-07-17,101,Bread,Bakery,20.08,0,0,Rainy,216,193
+2024-07-18,101,Onion,Vegetables,68.85,0,0,Cloudy,168,146
+2024-07-19,105,Potato,Vegetables,183.26,1,0,Sunny,252,212
+2024-07-20,105,Onion,Vegetables,61.37,1,1,Rainy,217,181
+2024-07-21,104,Noodles,Snacks,66.04,0,0,Rainy,226,177
+2024-07-22,105,Cooking Oil,Grocery,143.93,0,0,Sunny,86,64
+2024-07-23,105,Tea Powder,Beverages,186.28,1,0,Sunny,182,161
+2024-07-24,103,Curd,Dairy,163.96,0,0,Sunny,63,20
+2024-07-25,104,Curd,Dairy,91.04,0,0,Cloudy,94,70
+2024-07-26,105,Noodles,Snacks,63.32,1,0,Cloudy,87,56
+2024-07-27,102,Onion,Vegetables,64.71,0,0,Cloudy,72,58
+2024-07-28,105,Tea Powder,Beverages,57.92,1,1,Cloudy,254,233
+2024-07-29,101,Biscuits,Snacks,160.83,0,0,Rainy,63,33
+2024-07-30,101,Noodles,Snacks,128.16,1,0,Cloudy,128,82
+2024-07-31,104,Potato,Vegetables,38.91,0,0,Sunny,74,53
+2024-08-01,104,Rice,Grains,121.31,0,0,Cloudy,82,57
+2024-08-02,105,Curd,Dairy,162.49,1,0,Cloudy,176,146
+2024-08-03,104,Noodles,Snacks,87.07,0,0,Cloudy,78,46
+2024-08-04,104,Coffee,Beverages,136.19,0,1,Sunny,157,141
+2024-08-05,104,Bread,Bakery,184.62,1,0,Sunny,158,119
+2024-08-06,103,Curd,Dairy,47.74,0,1,Rainy,130,116
+2024-08-07,104,Potato,Vegetables,21.69,0,0,Sunny,94,68
+2024-08-08,103,Noodles,Snacks,36.2,1,0,Cloudy,207,195
+2024-08-09,103,Eggs,Poultry,86.55,1,0,Cloudy,214,204
+2024-08-10,102,Potato,Vegetables,79.69,0,0,Sunny,81,42
+2024-08-11,101,Sugar,Grocery,177.09,0,0,Cloudy,122,93
+2024-08-12,103,Potato,Vegetables,89.45,1,1,Rainy,173,126
+2024-08-13,101,Tea Powder,Beverages,154.22,0,0,Sunny,116,79
+2024-08-14,101,Potato,Vegetables,197.35,0,0,Sunny,114,79
+2024-08-15,101,Tomato,Vegetables,91.79,0,0,Sunny,229,185
+2024-08-16,102,Cooking Oil,Grocery,115.58,1,0,Cloudy,85,63
+2024-08-17,101,Bread,Bakery,113.86,0,0,Sunny,100,79
+2024-08-18,102,Bread,Bakery,47.42,0,0,Rainy,215,181
+2024-08-19,105,Coffee,Beverages,101.0,1,0,Rainy,102,74
+2024-08-20,102,Eggs,Poultry,11.56,1,1,Rainy,258,220
+2024-08-21,102,Noodles,Snacks,134.22,0,0,Rainy,217,204
+2024-08-22,103,Tomato,Vegetables,50.69,0,0,Rainy,201,175
+2024-08-23,103,Tea Powder,Beverages,85.78,1,1,Cloudy,254,230
+2024-08-24,105,Rice,Grains,74.02,0,0,Rainy,101,58
+2024-08-25,104,Rice,Grains,91.32,0,0,Cloudy,124,93
+2024-08-26,101,Rice,Grains,81.48,0,1,Cloudy,145,126
+2024-08-27,105,Eggs,Poultry,71.37,0,0,Sunny,134,110
+2024-08-28,102,Eggs,Poultry,22.88,1,0,Rainy,131,87
+2024-08-29,101,Sugar,Grocery,170.85,0,0,Sunny,81,55
+2024-08-30,101,Onion,Vegetables,153.2,0,0,Cloudy,229,196
+2024-08-31,104,Onion,Vegetables,134.89,0,0,Rainy,109,91
+2024-09-01,105,Tomato,Vegetables,101.33,0,0,Sunny,167,130
+2024-09-02,104,Milk,Dairy,89.56,0,0,Cloudy,128,83
+2024-09-03,101,Milk,Dairy,101.34,1,0,Sunny,154,117
+2024-09-04,101,Cooking Oil,Grocery,78.64,0,0,Cloudy,115,67
+2024-09-05,103,Noodles,Snacks,31.58,1,0,Rainy,229,199
+2024-09-06,105,Rice,Grains,15.0,0,0,Cloudy,109,78
+2024-09-07,101,Tea Powder,Beverages,111.7,1,0,Sunny,262,213
+2024-09-08,105,Biscuits,Snacks,74.4,0,0,Rainy,176,138
+2024-09-09,105,Milk,Dairy,95.93,0,0,Cloudy,129,115
+2024-09-10,104,Rice,Grains,106.75,0,0,Rainy,157,130
+2024-09-11,104,Rice,Grains,39.99,1,0,Rainy,159,142
+2024-09-12,104,Onion,Vegetables,63.58,0,0,Rainy,80,64
+2024-09-13,104,Tomato,Vegetables,170.69,0,0,Sunny,67,26
+2024-09-14,102,Milk,Dairy,54.99,0,0,Cloudy,119,99
+2024-09-15,104,Coffee,Beverages,111.51,1,0,Cloudy,113,66
+2024-09-16,105,Biscuits,Snacks,158.19,0,0,Sunny,162,123
+2024-09-17,105,Bread,Bakery,19.34,0,0,Rainy,55,44
+2024-09-18,105,Curd,Dairy,149.17,1,0,Sunny,95,49
+2024-09-19,105,Rice,Grains,99.36,0,0,Rainy,75,38
+2024-09-20,104,Biscuits,Snacks,128.19,0,0,Rainy,95,75
+2024-09-21,102,Biscuits,Snacks,168.21,0,0,Sunny,204,182
+2024-09-22,103,Tea Powder,Beverages,137.59,0,1,Cloudy,133,93
+2024-09-23,101,Noodles,Snacks,50.72,0,0,Sunny,123,98
+2024-09-24,104,Tea Powder,Beverages,141.04,1,0,Cloudy,108,95
+2024-09-25,104,Biscuits,Snacks,168.04,1,0,Cloudy,65,48
+2024-09-26,105,Biscuits,Snacks,189.02,0,0,Rainy,168,155
+2024-09-27,104,Curd,Dairy,79.08,0,0,Sunny,107,60
+2024-09-28,102,Sugar,Grocery,91.34,0,0,Rainy,196,147
+2024-09-29,105,Biscuits,Snacks,101.75,0,0,Sunny,200,166
+2024-09-30,101,Noodles,Snacks,169.45,0,0,Cloudy,129,106
+2024-10-01,104,Eggs,Poultry,171.01,0,0,Sunny,165,122
+2024-10-02,101,Eggs,Poultry,136.84,0,0,Sunny,77,53
+2024-10-03,103,Curd,Dairy,84.11,1,1,Sunny,154,140
+2024-10-04,105,Noodles,Snacks,197.55,0,0,Rainy,149,116
+2024-10-05,105,Wheat Flour,Grains,117.32,0,0,Rainy,229,197
+2024-10-06,105,Eggs,Poultry,60.27,0,0,Rainy,206,172
+2024-10-07,103,Coffee,Beverages,162.69,0,0,Rainy,119,106
+2024-10-08,101,Coffee,Beverages,125.46,0,0,Sunny,150,119
+2024-10-09,102,Coffee,Beverages,132.32,0,0,Sunny,70,30
+2024-10-10,105,Tea Powder,Beverages,142.34,0,1,Rainy,95,51
+2024-10-11,104,Rice,Grains,132.04,0,0,Cloudy,130,104
+2024-10-12,104,Onion,Vegetables,30.51,1,1,Cloudy,139,115
+2024-10-13,103,Wheat Flour,Grains,116.25,0,0,Sunny,120,88
+2024-10-14,101,Rice,Grains,64.47,0,0,Sunny,68,32
+2024-10-15,102,Eggs,Poultry,29.72,1,0,Cloudy,118,90
+2024-10-16,101,Milk,Dairy,31.44,0,0,Cloudy,201,185
+2024-10-17,101,Coffee,Beverages,17.88,0,0,Cloudy,109,80
+2024-10-18,104,Sugar,Grocery,146.72,0,0,Sunny,39,29
+2024-10-19,103,Biscuits,Snacks,70.1,1,0,Sunny,128,93
+2024-10-20,103,Bread,Bakery,118.55,1,0,Rainy,116,93
+2024-10-21,103,Onion,Vegetables,119.35,1,0,Rainy,102,78
+2024-10-22,102,Bread,Bakery,164.24,1,0,Cloudy,198,180
+2024-10-23,103,Noodles,Snacks,178.45,1,0,Rainy,146,113
+2024-10-24,101,Tomato,Vegetables,146.5,0,0,Sunny,192,160
+2024-10-25,105,Eggs,Poultry,99.27,0,0,Rainy,174,152
+2024-10-26,105,Eggs,Poultry,196.18,0,0,Rainy,92,73
+2024-10-27,103,Onion,Vegetables,176.03,0,0,Sunny,179,147
+2024-10-28,102,Eggs,Poultry,81.86,0,0,Cloudy,185,170
+2024-10-29,105,Wheat Flour,Grains,186.8,1,0,Sunny,137,99
+2024-10-30,104,Tea Powder,Beverages,112.61,0,0,Rainy,183,166
+2024-10-31,105,Tomato,Vegetables,173.81,1,0,Sunny,209,199
+2024-11-01,104,Eggs,Poultry,192.73,0,0,Cloudy,49,36
+2024-11-02,103,Bread,Bakery,141.03,0,0,Sunny,211,173
+2024-11-03,102,Cooking Oil,Grocery,127.3,0,0,Sunny,163,133
+2024-11-04,105,Onion,Vegetables,130.26,0,0,Sunny,32,21
+2024-11-05,104,Tomato,Vegetables,113.26,0,0,Sunny,212,192
+2024-11-06,102,Coffee,Beverages,187.2,0,0,Sunny,188,165
+2024-11-07,101,Milk,Dairy,73.37,0,0,Rainy,159,142
+2024-11-08,103,Rice,Grains,35.09,0,0,Rainy,82,36
+2024-11-09,103,Curd,Dairy,47.98,0,0,Sunny,132,92
+2024-11-10,103,Potato,Vegetables,31.65,0,0,Rainy,46,32
+2024-11-11,104,Potato,Vegetables,191.24,1,1,Cloudy,101,64
+2024-11-12,101,Potato,Vegetables,169.07,0,0,Cloudy,133,93
+2024-11-13,101,Noodles,Snacks,94.16,0,0,Cloudy,141,129
+2024-11-14,101,Biscuits,Snacks,186.09,0,0,Rainy,212,190
+2024-11-15,103,Milk,Dairy,129.96,0,0,Cloudy,138,89
+2024-11-16,105,Eggs,Poultry,34.22,0,0,Sunny,120,75
+2024-11-17,101,Eggs,Poultry,95.77,0,0,Cloudy,184,172
+2024-11-18,104,Milk,Dairy,153.92,0,0,Cloudy,199,158
+2024-11-19,103,Tea Powder,Beverages,34.03,0,0,Rainy,97,66
+2024-11-20,105,Tea Powder,Beverages,103.58,1,0,Rainy,83,60
+2024-11-21,104,Potato,Vegetables,168.2,0,0,Cloudy,215,176
+2024-11-22,104,Milk,Dairy,153.91,0,1,Rainy,61,49
+2024-11-23,105,Sugar,Grocery,130.32,1,0,Cloudy,131,108
+2024-11-24,105,Wheat Flour,Grains,68.86,0,0,Cloudy,88,75
+2024-11-25,104,Curd,Dairy,132.49,0,1,Sunny,118,72
+2024-11-26,104,Biscuits,Snacks,26.74,1,0,Rainy,138,93
+2024-11-27,101,Wheat Flour,Grains,107.28,0,0,Sunny,103,88
+2024-11-28,105,Eggs,Poultry,112.82,0,0,Sunny,82,46
+2024-11-29,104,Onion,Vegetables,22.18,0,0,Rainy,67,41
+2024-11-30,101,Tomato,Vegetables,76.76,0,0,Cloudy,205,172
+2024-12-01,103,Bread,Bakery,103.67,1,1,Sunny,133,106
+2024-12-02,101,Cooking Oil,Grocery,178.09,0,0,Cloudy,105,89
+2024-12-03,103,Wheat Flour,Grains,74.17,1,0,Sunny,168,130
+2024-12-04,102,Potato,Vegetables,80.12,1,0,Rainy,122,109
+2024-12-05,103,Onion,Vegetables,112.89,1,0,Rainy,180,139
+2024-12-06,102,Rice,Grains,71.69,0,0,Cloudy,133,123
+2024-12-07,102,Sugar,Grocery,24.87,1,0,Rainy,252,216
+2024-12-08,102,Tomato,Vegetables,167.75,0,0,Cloudy,141,130
+2024-12-09,102,Biscuits,Snacks,56.61,0,0,Cloudy,179,130
+2024-12-10,103,Coffee,Beverages,157.82,0,0,Cloudy,155,119
+2024-12-11,103,Potato,Vegetables,119.83,0,0,Cloudy,173,157
+2024-12-12,101,Bread,Bakery,190.33,1,0,Cloudy,201,165
+2024-12-13,103,Eggs,Poultry,97.51,0,0,Rainy,122,110
+2024-12-14,101,Tea Powder,Beverages,12.1,0,0,Rainy,213,168
+2024-12-15,101,Bread,Bakery,123.36,0,0,Sunny,192,154
+2024-12-16,105,Coffee,Beverages,131.86,1,0,Rainy,124,110
+2024-12-17,101,Onion,Vegetables,114.33,0,0,Rainy,109,79
+2024-12-18,103,Tea Powder,Beverages,116.15,0,0,Cloudy,96,76
+2024-12-19,102,Eggs,Poultry,66.52,0,0,Rainy,129,97
+2024-12-20,102,Biscuits,Snacks,100.42,0,1,Rainy,103,58
+2024-12-21,104,Onion,Vegetables,128.99,0,0,Sunny,63,29
+2024-12-22,102,Noodles,Snacks,175.54,0,0,Rainy,223,178
+2024-12-23,103,Rice,Grains,94.85,0,0,Rainy,77,64
+2024-12-24,101,Bread,Bakery,107.31,0,0,Rainy,151,126
+2024-12-25,102,Bread,Bakery,195.98,1,0,Sunny,226,214
+2024-12-26,101,Onion,Vegetables,40.44,0,0,Rainy,84,35
+2024-12-27,104,Curd,Dairy,105.26,0,0,Rainy,244,196
+2024-12-28,103,Eggs,Poultry,91.26,1,0,Sunny,142,121
+2024-12-29,101,Rice,Grains,81.81,0,0,Rainy,133,121
+2024-12-30,101,Bread,Bakery,21.71,1,0,Rainy,142,123
+2024-01-01,105,Coffee,Beverages,146.86,0,0,Rainy,239,191
+2024-01-02,105,Cooking Oil,Grocery,64.08,0,0,Rainy,119,76
+2024-01-03,101,Tomato,Vegetables,193.15,0,0,Cloudy,154,134
+2024-01-04,103,Potato,Vegetables,137.43,0,0,Sunny,224,183
+2024-01-05,105,Tomato,Vegetables,76.11,0,0,Cloudy,169,138
+2024-01-06,103,Sugar,Grocery,99.35,1,0,Cloudy,224,185
+2024-01-07,102,Biscuits,Snacks,132.6,1,0,Rainy,212,182
+2024-01-08,103,Sugar,Grocery,168.23,0,0,Sunny,87,52
+2024-01-09,103,Sugar,Grocery,170.22,0,0,Sunny,85,74
+2024-01-10,101,Rice,Grains,19.75,0,0,Rainy,68,49
+2024-01-11,103,Milk,Dairy,52.01,0,0,Sunny,70,37
+2024-01-12,102,Cooking Oil,Grocery,87.25,0,0,Rainy,202,187
+2024-01-13,105,Wheat Flour,Grains,85.41,0,0,Rainy,100,81
+2024-01-14,102,Onion,Vegetables,45.6,1,0,Sunny,114,100
+2024-01-15,101,Noodles,Snacks,164.63,0,0,Rainy,107,74
+2024-01-16,105,Bread,Bakery,181.65,0,1,Sunny,143,96
+2024-01-17,103,Sugar,Grocery,147.24,0,0,Cloudy,217,195
+2024-01-18,101,Bread,Bakery,83.42,0,0,Rainy,155,142
+2024-01-19,103,Coffee,Beverages,191.75,1,0,Rainy,116,84
+2024-01-20,102,Sugar,Grocery,47.79,1,0,Cloudy,235,202
+2024-01-21,102,Onion,Vegetables,105.2,0,0,Rainy,212,168
+2024-01-22,104,Rice,Grains,197.56,0,0,Sunny,214,195
+2024-01-23,102,Noodles,Snacks,108.7,0,1,Cloudy,115,100
+2024-01-24,101,Bread,Bakery,86.07,1,0,Rainy,245,209
+2024-01-25,103,Rice,Grains,144.18,1,0,Sunny,151,116
+2024-01-26,103,Eggs,Poultry,85.65,0,1,Rainy,134,105
+2024-01-27,104,Wheat Flour,Grains,71.88,1,0,Rainy,185,163
+2024-01-28,101,Milk,Dairy,95.61,0,0,Cloudy,142,109
+2024-01-29,105,Rice,Grains,30.79,0,0,Rainy,185,173
+2024-01-30,101,Milk,Dairy,53.88,1,0,Cloudy,194,174
+2024-01-31,102,Cooking Oil,Grocery,75.76,0,0,Sunny,198,171
+2024-02-01,102,Eggs,Poultry,173.34,0,0,Sunny,135,120
+2024-02-02,105,Bread,Bakery,149.44,0,0,Rainy,67,48
+2024-02-03,102,Wheat Flour,Grains,158.02,0,0,Sunny,50,25
+2024-02-04,105,Tea Powder,Beverages,96.94,0,0,Rainy,181,153
+2024-02-05,104,Wheat Flour,Grains,148.05,0,0,Cloudy,231,191
+2024-02-06,105,Potato,Vegetables,168.05,0,0,Rainy,140,124
+2024-02-07,104,Tea Powder,Beverages,75.58,0,0,Cloudy,142,121
+2024-02-08,105,Milk,Dairy,56.12,1,0,Sunny,116,98
+2024-02-09,105,Tea Powder,Beverages,134.84,1,0,Cloudy,235,187

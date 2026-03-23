@@ -1,0 +1,232 @@
+{% extends 'base.html' %}
+{% block title %}RetailAI — Home{% endblock %}
+{% block content %}
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-bg-shapes">
+    <div class="shape s1"></div>
+    <div class="shape s2"></div>
+    <div class="shape s3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fa-solid fa-robot"></i> AI-Powered Forecasting</div>
+    <h1 class="hero-title">
+      Predict Supply &<br><span class="gradient-text">Demand</span> with AI
+    </h1>
+    <p class="hero-sub">Advanced Machine Learning system designed for local retail markets. Upload your sales data, get instant demand forecasts, and make smarter inventory decisions.</p>
+    <div class="hero-cta">
+      {% if session.get('user_id') %}
+      <a href="{{ url_for('dashboard') }}" class="btn-primary-lg"><i class="fa-solid fa-gauge-high"></i> Go to Dashboard</a>
+      {% else %}
+      <a href="{{ url_for('signup') }}" class="btn-primary-lg"><i class="fa-solid fa-rocket"></i> Get Started Free</a>
+      <a href="{{ url_for('about') }}" class="btn-outline-lg"><i class="fa-solid fa-circle-info"></i> Learn More</a>
+      {% endif %}
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><span class="stat-num" data-target="95">0</span>%<br><small>Accuracy</small></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><span class="stat-num" data-target="500">0</span>+<br><small>Products</small></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><span class="stat-num" data-target="12">0</span>x<br><small>Faster Insights</small></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="chart-card floating">
+      <div class="chart-card-header"><span class="dot green"></span><span>Live Demand</span></div>
+      <canvas id="heroChart" width="320" height="160"></canvas>
+    </div>
+    <div class="mini-card mc1 floating-slow"><i class="fa-solid fa-arrow-trend-up text-green"></i><span>+24% Sales</span></div>
+    <div class="mini-card mc2 floating-fast"><i class="fa-solid fa-boxes-stacked text-amber"></i><span>Stock Alert</span></div>
+    <div class="mini-card mc3 floating-slow"><i class="fa-solid fa-brain text-purple"></i><span>AI Active</span></div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+  <div class="section-header">
+    <div class="section-tag">Features</div>
+    <h2>Everything you need to <span class="gradient-text">predict smarter</span></h2>
+    <p>Powerful tools built for local retail businesses</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card" data-delay="0">
+      <div class="feature-icon" style="background:linear-gradient(135deg,#667eea,#764ba2)"><i class="fa-solid fa-upload"></i></div>
+      <h3>CSV Data Upload</h3>
+      <p>Simply upload your sales data in CSV format. Our system parses, cleans and prepares data automatically.</p>
+    </div>
+    <div class="feature-card" data-delay="100">
+      <div class="feature-icon" style="background:linear-gradient(135deg,#f093fb,#f5576c)"><i class="fa-solid fa-brain"></i></div>
+      <h3>ML Prediction Engine</h3>
+      <p>Linear Regression & Random Forest models trained on your data to deliver highly accurate demand forecasts.</p>
+    </div>
+    <div class="feature-card" data-delay="200">
+      <div class="feature-icon" style="background:linear-gradient(135deg,#4facfe,#00f2fe)"><i class="fa-solid fa-chart-area"></i></div>
+      <h3>Interactive Charts</h3>
+      <p>Beautiful, colorful Chart.js visualizations showing actual vs predicted demand, product comparisons and trends.</p>
+    </div>
+    <div class="feature-card" data-delay="300">
+      <div class="feature-icon" style="background:linear-gradient(135deg,#43e97b,#38f9d7)"><i class="fa-solid fa-warehouse"></i></div>
+      <h3>Inventory Recommendations</h3>
+      <p>Smart recommendations on reorder points, safety stock, and whether to increase or reduce orders.</p>
+    </div>
+    <div class="feature-card" data-delay="400">
+      <div class="feature-icon" style="background:linear-gradient(135deg,#fa709a,#fee140)"><i class="fa-solid fa-shield-halved"></i></div>
+      <h3>Secure Authentication</h3>
+      <p>User registration and login with encrypted password storage, session management and personal dashboards.</p>
+    </div>
+    <div class="feature-card" data-delay="500">
+      <div class="feature-icon" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb)"><i class="fa-solid fa-mobile-screen"></i></div>
+      <h3>Fully Responsive</h3>
+      <p>Seamlessly works on desktop, tablet and mobile devices with a modern glassmorphism design language.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Demo Chart Section -->
+<section class="demo-section">
+  <div class="demo-content">
+    <div class="section-tag">Live Preview</div>
+    <h2>See it in <span class="gradient-text">action</span></h2>
+    <p>Here's how our AI predicts demand trends for retail products across different months.</p>
+    <ul class="demo-list">
+      <li><i class="fa-solid fa-check-circle text-green"></i> Upload your CSV</li>
+      <li><i class="fa-solid fa-check-circle text-green"></i> Select target product</li>
+      <li><i class="fa-solid fa-check-circle text-green"></i> Choose ML model</li>
+      <li><i class="fa-solid fa-check-circle text-green"></i> Get instant predictions</li>
+    </ul>
+    {% if not session.get('user_id') %}
+    <a href="{{ url_for('signup') }}" class="btn-primary-lg mt-2"><i class="fa-solid fa-play"></i> Try It Now</a>
+    {% endif %}
+  </div>
+  <div class="demo-charts">
+    <div class="chart-wrapper glass-card">
+      <h4><i class="fa-solid fa-chart-line"></i> Demand Prediction Preview</h4>
+      <canvas id="demoChart" height="220"></canvas>
+    </div>
+    <div class="mini-charts-row">
+      <div class="mini-chart-card glass-card">
+        <h5>Product Comparison</h5>
+        <canvas id="barChart" height="140"></canvas>
+      </div>
+      <div class="mini-chart-card glass-card">
+        <h5>Market Share</h5>
+        <canvas id="pieChart" height="140"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section class="how-section">
+  <div class="section-header">
+    <div class="section-tag">Process</div>
+    <h2>How It <span class="gradient-text">Works</span></h2>
+  </div>
+  <div class="steps-container">
+    <div class="step-item">
+      <div class="step-num">01</div>
+      <div class="step-icon"><i class="fa-solid fa-user-plus"></i></div>
+      <h3>Sign Up</h3>
+      <p>Create your free account in seconds</p>
+    </div>
+    <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+    <div class="step-item">
+      <div class="step-num">02</div>
+      <div class="step-icon"><i class="fa-solid fa-file-csv"></i></div>
+      <h3>Upload Data</h3>
+      <p>Upload your CSV sales dataset</p>
+    </div>
+    <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+    <div class="step-item">
+      <div class="step-num">03</div>
+      <div class="step-icon"><i class="fa-solid fa-gears"></i></div>
+      <h3>AI Predicts</h3>
+      <p>Our ML models analyze and forecast</p>
+    </div>
+    <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+    <div class="step-item">
+      <div class="step-num">04</div>
+      <div class="step-icon"><i class="fa-solid fa-chart-pie"></i></div>
+      <h3>Get Insights</h3>
+      <p>View charts and act on recommendations</p>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+// Animated counters
+document.querySelectorAll('.stat-num').forEach(el => {
+  const target = +el.dataset.target;
+  let cur = 0;
+  const step = target / 60;
+  const timer = setInterval(() => {
+    cur += step;
+    if (cur >= target) { cur = target; clearInterval(timer); }
+    el.textContent = Math.floor(cur);
+  }, 25);
+});
+
+// Hero mini chart
+const hCtx = document.getElementById('heroChart').getContext('2d');
+new Chart(hCtx, {
+  type:'line',
+  data:{
+    labels:['Jan','Feb','Mar','Apr','May','Jun','Jul'],
+    datasets:[
+      {label:'Actual',data:[120,145,132,160,175,158,190],borderColor:'#4facfe',backgroundColor:'rgba(79,172,254,0.15)',tension:0.4,fill:true,pointRadius:3},
+      {label:'Predicted',data:[125,140,138,155,180,162,195],borderColor:'#fa709a',backgroundColor:'transparent',borderDash:[5,3],tension:0.4,pointRadius:3}
+    ]
+  },
+  options:{responsive:true,plugins:{legend:{display:false}},scales:{x:{grid:{color:'rgba(255,255,255,0.1)'},ticks:{color:'rgba(255,255,255,0.6)',font:{size:9}}},y:{grid:{color:'rgba(255,255,255,0.1)'},ticks:{color:'rgba(255,255,255,0.6)',font:{size:9}}}}}
+});
+
+// Demo line chart
+const dCtx = document.getElementById('demoChart').getContext('2d');
+const demoLabels = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+new Chart(dCtx, {
+  type:'line',
+  data:{
+    labels:demoLabels,
+    datasets:[
+      {label:'Actual Demand',data:[310,340,290,380,420,395,450,480,460,510,540,590],borderColor:'#667eea',backgroundColor:'rgba(102,126,234,0.1)',tension:0.4,fill:true},
+      {label:'AI Prediction',data:[null,null,null,null,null,null,null,null,460,520,550,600],borderColor:'#f5576c',backgroundColor:'rgba(245,87,108,0.1)',borderDash:[6,3],tension:0.4,fill:true}
+    ]
+  },
+  options:{responsive:true,plugins:{legend:{position:'top',labels:{color:'#ccc'}}},scales:{x:{ticks:{color:'#888'}},y:{ticks:{color:'#888'}}}}
+});
+
+// Bar chart
+const bCtx = document.getElementById('barChart').getContext('2d');
+new Chart(bCtx, {
+  type:'bar',
+  data:{
+    labels:['Rice','Wheat','Sugar','Oil','Tea'],
+    datasets:[{label:'Sales',data:[480,350,290,410,220],backgroundColor:['#667eea','#f5576c','#43e97b','#4facfe','#fa709a'],borderRadius:6}]
+  },
+  options:{responsive:true,plugins:{legend:{display:false}},scales:{x:{ticks:{color:'#888',font:{size:10}}},y:{ticks:{color:'#888',font:{size:10}}}}}
+});
+
+// Pie chart
+const pCtx = document.getElementById('pieChart').getContext('2d');
+new Chart(pCtx, {
+  type:'doughnut',
+  data:{
+    labels:['Rice','Wheat','Sugar','Oil','Tea'],
+    datasets:[{data:[30,22,18,25,15],backgroundColor:['#667eea','#f5576c','#43e97b','#4facfe','#fa709a'],borderWidth:0}]
+  },
+  options:{responsive:true,plugins:{legend:{position:'bottom',labels:{color:'#888',font:{size:10}}}}}
+});
+
+// Feature cards animation
+const cards = document.querySelectorAll('.feature-card');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+},{threshold:0.1});
+cards.forEach(c => observer.observe(c));
+</script>
+{% endblock %}

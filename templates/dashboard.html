@@ -1,0 +1,421 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard — RetailAI{% endblock %}
+{% block content %}
+<div class="dashboard-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-user">
+      <div class="sidebar-avatar"><i class="fa-solid fa-circle-user"></i></div>
+      <div>
+        <div class="sidebar-uname">{{ session.username }}</div>
+        <div class="sidebar-email">{{ session.email }}</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#upload-section" class="sb-link active" onclick="scrollTo('upload-section')"><i class="fa-solid fa-upload"></i> Upload Data</a>
+      <a href="#dataset-section" class="sb-link" onclick="scrollTo('dataset-section')"><i class="fa-solid fa-table"></i> Dataset Preview</a>
+      <a href="#predict-section" class="sb-link" onclick="scrollTo('predict-section')"><i class="fa-solid fa-brain"></i> Prediction</a>
+      <a href="#results-section" class="sb-link" onclick="scrollTo('results-section')"><i class="fa-solid fa-chart-bar"></i> Results & Charts</a>
+      <a href="#history-section" class="sb-link" onclick="scrollTo('history-section')"><i class="fa-solid fa-clock-rotate-left"></i> History</a>
+      <a href="{{ url_for('generate_sample_csv') }}" class="sb-link sample-link"><i class="fa-solid fa-download"></i> Sample CSV</a>
+    </nav>
+    <a href="{{ url_for('logout') }}" class="sidebar-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="dashboard-main">
+    <!-- Header -->
+    <div class="dashboard-header">
+      <button class="sidebar-toggle" onclick="toggleSidebar()"><i class="fa-solid fa-bars"></i></button>
+      <div>
+        <h1 class="dash-title">AI Dashboard</h1>
+        <p class="dash-sub">Supply & Demand Prediction System</p>
+      </div>
+      <div class="dash-actions">
+        <a href="{{ url_for('generate_sample_csv') }}" class="btn-sm-outline"><i class="fa-solid fa-download"></i> Sample CSV</a>
+      </div>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="kpi-row">
+      <div class="kpi-card" style="--accent:#667eea">
+        <i class="fa-solid fa-file-csv kpi-icon"></i>
+        <div><span class="kpi-num" id="kpiFiles">{{ files|length }}</span><span class="kpi-label">Files Uploaded</span></div>
+      </div>
+      <div class="kpi-card" style="--accent:#f5576c">
+        <i class="fa-solid fa-brain kpi-icon"></i>
+        <div><span class="kpi-num" id="kpiPreds">{{ predictions|length }}</span><span class="kpi-label">Predictions Made</span></div>
+      </div>
+      <div class="kpi-card" style="--accent:#43e97b">
+        <i class="fa-solid fa-box-open kpi-icon"></i>
+        <div><span class="kpi-num" id="kpiProducts">0</span><span class="kpi-label">Products Loaded</span></div>
+      </div>
+      <div class="kpi-card" style="--accent:#4facfe">
+        <i class="fa-solid fa-percent kpi-icon"></i>
+        <div><span class="kpi-num" id="kpiAccuracy">—</span><span class="kpi-label">Last R² Score</span></div>
+      </div>
+    </div>
+
+    <!-- Upload Section -->
+    <section class="dash-section" id="upload-section">
+      <div class="section-title-row">
+        <h2><i class="fa-solid fa-upload"></i> Upload Dataset</h2>
+      </div>
+      <div class="upload-zone glass-card" id="uploadZone">
+        <div class="upload-inner" id="uploadInner">
+          <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+          <h3>Drop your CSV file here</h3>
+          <p>or click to browse files</p>
+          <input type="file" id="csvFile" accept=".csv" style="display:none" onchange="handleFileSelect(this)">
+          <button class="btn-primary-sm" onclick="document.getElementById('csvFile').click()"><i class="fa-solid fa-folder-open"></i> Browse File</button>
+          <p class="upload-hint">Only .CSV files are accepted</p>
+        </div>
+      </div>
+      <div id="uploadInfo" class="upload-info" style="display:none"></div>
+    </section>
+
+    <!-- Dataset Preview -->
+    <section class="dash-section" id="dataset-section" style="display:none">
+      <div class="section-title-row">
+        <h2><i class="fa-solid fa-table"></i> Dataset Preview</h2>
+        <span class="badge-info" id="datasetBadge"></span>
+      </div>
+      <div class="table-wrapper glass-card">
+        <table class="data-table" id="previewTable">
+          <thead id="tableHead"></thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Prediction Controls -->
+    <section class="dash-section" id="predict-section" style="display:none">
+      <div class="section-title-row">
+        <h2><i class="fa-solid fa-gears"></i> Prediction Controls</h2>
+      </div>
+      <div class="predict-form glass-card">
+        <div class="predict-grid">
+          <div class="form-group">
+            <label><i class="fa-solid fa-tag"></i> Product Column</label>
+            <select id="productCol" class="form-control" onchange="loadProducts()">
+              <option value="">— Select column —</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label><i class="fa-solid fa-box"></i> Product Name</label>
+            <select id="productName" class="form-control">
+              <option value="">— Select product —</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label><i class="fa-solid fa-bullseye"></i> Target Column (to predict)</label>
+            <select id="targetCol" class="form-control">
+              <option value="">— Select target —</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label><i class="fa-solid fa-robot"></i> ML Model</label>
+            <select id="mlModel" class="form-control">
+              <option value="linear">Linear Regression</option>
+              <option value="random_forest">Random Forest</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn-predict" id="predictBtn" onclick="runPrediction()">
+          <i class="fa-solid fa-brain"></i> Run AI Prediction
+        </button>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="dash-section" id="results-section" style="display:none">
+      <div class="section-title-row">
+        <h2><i class="fa-solid fa-chart-bar"></i> Prediction Results</h2>
+      </div>
+
+      <!-- Result Cards -->
+      <div class="result-cards" id="resultCards"></div>
+      
+      <!-- Model Comparison Table -->
+      <div class="glass-card" id="modelComparison" style="display:none; margin-bottom:1.5rem;">
+        <h4 style="margin-bottom:1rem; display:flex; align-items:center; gap:8px;"><i class="fa-solid fa-table-list"></i> Model Comparison</h4>
+        <table class="data-table">
+          <thead>
+            <tr><th>Model</th><th>Next Prediction</th><th>R² Score</th><th>MAE</th><th>RMSE</th><th>Winner</th></tr>
+          </thead>
+          <tbody id="comparisonTableBody"></tbody>
+        </table>
+      </div>
+
+      <!-- Recommendation -->
+      <div id="recommendationBox" class="recommendation-box glass-card" style="display:none"></div>
+
+      <!-- Charts Grid -->
+      <div class="charts-grid">
+        <div class="chart-box glass-card">
+          <h4><i class="fa-solid fa-chart-line"></i> Actual vs Predicted Demand</h4>
+          <canvas id="mainChart" height="280"></canvas>
+        </div>
+        <div class="chart-box glass-card">
+          <h4><i class="fa-solid fa-chart-bar"></i> Demand Distribution</h4>
+          <canvas id="barResultChart" height="280"></canvas>
+        </div>
+        <div class="chart-box glass-card">
+          <h4><i class="fa-solid fa-circle-dot"></i> Prediction Accuracy</h4>
+          <canvas id="scatterChart" height="280"></canvas>
+        </div>
+        <div class="chart-box glass-card">
+          <h4><i class="fa-solid fa-chart-area"></i> Moving Average Trend</h4>
+          <canvas id="trendChart" height="280"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- History -->
+    <section class="dash-section" id="history-section">
+        <div class="section-title-row">
+          <h2><i class="fa-solid fa-clock-rotate-left"></i> Prediction History</h2>
+          <a href="{{ url_for('export_predictions') }}" class="btn-sm-outline" style="margin-left:auto"><i class="fa-solid fa-download"></i> Export CSV</a>
+        </div>
+      <div class="glass-card">
+        {% if predictions %}
+        <table class="data-table">
+          <thead>
+            <tr><th>Product</th><th>Predicted Demand</th><th>Model</th><th>R² Score</th><th>MAE</th><th>Date</th></tr>
+          </thead>
+          <tbody>
+            {% for p in predictions %}
+            <tr>
+              <td><span class="badge-product">{{ p.product_name }}</span></td>
+              <td><strong>{{ "%.2f"|format(p.predicted_demand) }}</strong></td>
+              <td><span class="badge-model">{{ p.model_used }}</span></td>
+              <td><span class="badge-score">{{ "%.4f"|format(p.r2) }}</span></td>
+              <td>{{ "%.4f"|format(p.mae) }}</td>
+              <td>{{ p.created_at[:16] }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        {% else %}
+        <div class="empty-state">
+          <i class="fa-solid fa-chart-simple"></i>
+          <p>No predictions yet. Upload a CSV and run your first prediction!</p>
+        </div>
+        {% endif %}
+      </div>
+    </section>
+  </main>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+let uploadedFilename = '';
+let uploadedData = null;
+let mainChart, barResultChart, scatterChart, trendChart;
+
+// Drag and drop
+const zone = document.getElementById('uploadZone');
+zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('drag-active'); });
+zone.addEventListener('dragleave', () => zone.classList.remove('drag-active'));
+zone.addEventListener('drop', e => {
+  e.preventDefault(); zone.classList.remove('drag-active');
+  const file = e.dataTransfer.files[0];
+  if(file && file.name.endsWith('.csv')) { document.getElementById('csvFile').files = e.dataTransfer.files; handleFileSelect({files:[file]}); }
+  else showToast('Please drop a CSV file','error');
+});
+
+async function handleFileSelect(input) {
+  const file = input.files[0];
+  if(!file) return;
+  showLoading(true);
+  const fd = new FormData();
+  fd.append('file', file);
+  try {
+    const res = await fetch('/upload_csv', {method:'POST', body:fd});
+    const data = await res.json();
+    showLoading(false);
+    if(data.status === 'success') {
+      showToast(data.message, 'success');
+      uploadedFilename = data.filename;
+      uploadedData = data;
+      document.getElementById('kpiProducts').textContent = data.products.length;
+      showUploadInfo(data);
+      renderPreviewTable(data.columns, data.preview);
+      populateSelects(data.columns, data.numeric_columns, data.products);
+      document.getElementById('dataset-section').style.display='';
+      document.getElementById('predict-section').style.display='';
+    } else {
+      showToast(data.message, 'error');
+    }
+  } catch(e) { showLoading(false); showToast('Upload failed: '+e.message,'error'); }
+}
+
+function showUploadInfo(data) {
+  const el = document.getElementById('uploadInfo');
+  el.innerHTML = `<div class="file-info-bar"><i class="fa-solid fa-file-csv"></i><span>${data.rows} rows</span><span>${data.columns.length} columns</span><span class="text-green"><i class="fa-solid fa-check-circle"></i> Ready</span></div>`;
+  el.style.display='';
+}
+
+function renderPreviewTable(cols, rows) {
+  const head = document.getElementById('tableHead');
+  const body = document.getElementById('tableBody');
+  head.innerHTML = '<tr>' + cols.map(c=>`<th>${c}</th>`).join('') + '</tr>';
+  body.innerHTML = rows.map(r=>'<tr>'+cols.map(c=>`<td>${r[c]??''}</td>`).join('')+'</tr>').join('');
+  document.getElementById('datasetBadge').textContent = `${rows.length} rows shown`;
+}
+
+function populateSelects(cols, numericCols, products) {
+  const pCol = document.getElementById('productCol');
+  const pName = document.getElementById('productName');
+  const tCol = document.getElementById('targetCol');
+  pCol.innerHTML = '<option value="">— Select column —</option>' + cols.map(c=>`<option value="${c}">${c}</option>`).join('');
+  tCol.innerHTML = '<option value="">— Select target —</option>' + numericCols.map(c=>`<option value="${c}">${c}</option>`).join('');
+  pName.innerHTML = '<option value="">— Select product —</option>' + products.map(p=>`<option value="${p}">${p}</option>`).join('');
+  // Auto-select common columns
+  const colLower = cols.map(c=>c.toLowerCase());
+  const prodIdx = colLower.findIndex(c=>c.includes('product')||c.includes('name')||c.includes('item'));
+  if(prodIdx>=0){ pCol.value=cols[prodIdx]; loadProducts(); }
+  const demIdx = colLower.findIndex(c=>c.includes('demand')||c.includes('sales')||c.includes('qty'));
+  if(demIdx>=0) tCol.value=cols[demIdx];
+}
+
+function loadProducts() {
+  if(!uploadedData) return;
+  const col = document.getElementById('productCol').value;
+  const pName = document.getElementById('productName');
+  if(!col){ pName.innerHTML='<option value="">— Select product —</option>'; return; }
+  pName.innerHTML = '<option value="">— Select product —</option>' + uploadedData.products.map(p=>`<option value="${p}">${p}</option>`).join('');
+}
+
+async function runPrediction() {
+  const productCol = document.getElementById('productCol').value;
+  const productName = document.getElementById('productName').value;
+  const targetCol = document.getElementById('targetCol').value;
+  const model = document.getElementById('mlModel').value;
+  if(!uploadedFilename){ showToast('Please upload a CSV file first','error'); return; }
+  if(!productCol||!productName||!targetCol){ showToast('Please select all fields','error'); return; }
+  showLoading(true);
+  try {
+    const res = await fetch('/predict', {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({filename:uploadedFilename,product_col:productCol,product_name:productName,target_col:targetCol,model_type:model})
+    });
+    const data = await res.json();
+    showLoading(false);
+    if(data.status==='success') {
+      showToast(`✅ Prediction complete for ${data.product}!`,'success');
+      document.getElementById('kpiAccuracy').textContent = data.r2;
+      showResults(data);
+      document.getElementById('results-section').style.display='';
+      document.getElementById('results-section').scrollIntoView({behavior:'smooth'});
+    } else {
+      showToast(data.message,'error');
+    }
+  } catch(e){ showLoading(false); showToast('Prediction failed: '+e.message,'error'); }
+}
+
+function showResults(data) {
+  document.getElementById('resultCards').innerHTML = `
+    <div class="result-card" style="--accent:#667eea">
+      <div class="rc-icon"><i class="fa-solid fa-chart-line"></i></div>
+      <div class="rc-val">${data.predicted_demand}</div>
+      <div class="rc-label">Predicted Demand</div>
+    </div>
+    <div class="result-card" style="--accent:#43e97b">
+      <div class="rc-icon"><i class="fa-solid fa-calculator"></i></div>
+      <div class="rc-val">${data.avg_demand}</div>
+      <div class="rc-label">Average Demand</div>
+    </div>
+    <div class="result-card" style="--accent:#4facfe">
+      <div class="rc-icon"><i class="fa-solid fa-bullseye"></i></div>
+      <div class="rc-val">${data.r2}</div>
+      <div class="rc-label">R² Score</div>
+    </div>
+    <div class="result-card" style="--accent:#fa709a">
+      <div class="rc-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+      <div class="rc-val">${data.mae}</div>
+      <div class="rc-label">MAE</div>
+    </div>
+    <div class="result-card" style="--accent:#a855f7">
+      <div class="rc-icon"><i class="fa-solid fa-wave-square"></i></div>
+      <div class="rc-val">${data.rmse}</div>
+      <div class="rc-label">RMSE</div>
+    </div>
+    <div class="result-card" style="--accent:#f093fb">
+      <div class="rc-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+      <div class="rc-val">${data.reorder_point}</div>
+      <div class="rc-label">Reorder Point</div>
+    </div>
+    <div class="result-card" style="--accent:#fee140">
+      <div class="rc-icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <div class="rc-val">${data.safety_stock}</div>
+      <div class="rc-label">Safety Stock</div>
+    </div>`;
+
+  const recBox = document.getElementById('recommendationBox');
+  recBox.innerHTML = `<div class="rec-inner rec-${data.rec_class}"><i class="fa-solid fa-lightbulb"></i><div><strong>Inventory Recommendation</strong><p>${data.recommendation}</p></div></div>`;
+  recBox.style.display='';
+
+  renderCharts(data);
+}
+
+function renderCharts(data) {
+  if(mainChart) mainChart.destroy();
+  if(barResultChart) barResultChart.destroy();
+  if(scatterChart) scatterChart.destroy();
+  if(trendChart) trendChart.destroy();
+
+  const labels = data.chart_labels;
+  const actual = data.actual;
+  const predicted = data.predicted;
+
+  mainChart = new Chart(document.getElementById('mainChart'), {
+    type:'line',
+    data:{labels,datasets:[
+      {label:'Actual',data:actual,borderColor:'#4facfe',backgroundColor:'rgba(79,172,254,0.15)',tension:0.4,fill:true,pointRadius:4},
+      {label:'Predicted',data:predicted,borderColor:'#fa709a',backgroundColor:'rgba(250,112,154,0.15)',borderDash:[6,3],tension:0.4,fill:true,pointRadius:4}
+    ]},
+    options:{responsive:true,plugins:{legend:{labels:{color:'#ccc'}}},scales:{x:{ticks:{color:'#888'}},y:{ticks:{color:'#888'}}}}
+  });
+
+  barResultChart = new Chart(document.getElementById('barResultChart'), {
+    type:'bar',
+    data:{labels:labels.slice(0,10),datasets:[
+      {label:'Actual',data:actual.slice(0,10),backgroundColor:'rgba(79,172,254,0.7)',borderRadius:6},
+      {label:'Predicted',data:predicted.slice(0,10),backgroundColor:'rgba(250,112,154,0.7)',borderRadius:6}
+    ]},
+    options:{responsive:true,plugins:{legend:{labels:{color:'#ccc'}}},scales:{x:{ticks:{color:'#888'}},y:{ticks:{color:'#888'}}}}
+  });
+
+  const scatterData = actual.map((a,i)=>({x:a,y:predicted[i]}));
+  scatterChart = new Chart(document.getElementById('scatterChart'), {
+    type:'scatter',
+    data:{datasets:[{label:'Actual vs Predicted',data:scatterData,backgroundColor:'rgba(102,126,234,0.6)',pointRadius:5}]},
+    options:{responsive:true,plugins:{legend:{labels:{color:'#ccc'}}},scales:{x:{title:{display:true,text:'Actual',color:'#888'},ticks:{color:'#888'}},y:{title:{display:true,text:'Predicted',color:'#888'},ticks:{color:'#888'}}}}
+  });
+
+  // Moving average
+  const ma = data.moving_avg || actual.map((_, i, arr) => { const s = arr.slice(Math.max(0,i-2),i+1); return s.reduce((a,b)=>a+b,0)/s.length; });
+  trendChart = new Chart(document.getElementById('trendChart'), {
+    type:'line',
+    data:{labels,datasets:[
+      {label:'Actual',data:actual,borderColor:'#667eea',tension:0.4,pointRadius:2,borderWidth:1.5},
+      {label:'Moving Avg (3)',data:ma,borderColor:'#43e97b',tension:0.4,borderWidth:2.5,pointRadius:0,fill:false}
+    ]},
+    options:{responsive:true,plugins:{legend:{labels:{color:'#ccc'}}},scales:{x:{ticks:{color:'#888'}},y:{ticks:{color:'#888'}}}}
+  });
+}
+
+function toggleSidebar() {
+  document.getElementById('sidebar').classList.toggle('open');
+}
+function scrollTo(id) {
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+  document.querySelectorAll('.sb-link').forEach(l=>l.classList.remove('active'));
+  event.target.classList.add('active');
+}
+</script>
+{% endblock %}

@@ -1,0 +1,5 @@
+flask==3.0.0
+pandas==2.0.3
+numpy==1.26.2
+scikit-learn==1.5.2
+werkzeug==3.0.1
